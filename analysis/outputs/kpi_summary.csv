@@ -1,0 +1,5 @@
+metric,observed_value,action
+Manual reporting share,26.1%,Prioritize spreadsheet-to-dashboard migrations
+Preparation hours per run,3.8 vs 0.8,Use saved semantic metrics and scheduled refresh
+Open request backlog,40,Publish ranked intake and weekly triage
+Automated task time,48.9%,Start with high-risk reconciliation steps

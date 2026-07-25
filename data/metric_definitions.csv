@@ -1,0 +1,37 @@
+metric_id,metric_name,domain,trusted_source,owner_role,definition_status,freshness_target_hours
+MET-001,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.billing_usage_daily,Ops Analytics,Approved,4
+MET-002,Time to launch — Cloud Operations,Cloud Operations,warehouse.instance_lifecycle,Data Platform,Approved,24
+MET-003,Usage billing exceptions — Finance,Finance,warehouse.tooling_requests,Finance Systems,Approved,24
+MET-004,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.reporting_runs,Ops Analytics,Approved,4
+MET-005,Executive dashboard adoption — Customer Success,Customer Success,warehouse.billing_usage_daily,Data Platform,Approved,24
+MET-006,Request backlog aging — People Operations,People Operations,warehouse.instance_lifecycle,Finance Systems,Approved,24
+MET-007,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.tooling_requests,Ops Analytics,Approved,4
+MET-008,Time to launch — Cloud Operations,Cloud Operations,warehouse.reporting_runs,Data Platform,Approved,24
+MET-009,Usage billing exceptions — Finance,Finance,warehouse.billing_usage_daily,Finance Systems,Approved,24
+MET-010,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.instance_lifecycle,Ops Analytics,Approved,4
+MET-011,Executive dashboard adoption — Customer Success,Customer Success,warehouse.tooling_requests,Data Platform,Approved,24
+MET-012,Request backlog aging — People Operations,People Operations,warehouse.reporting_runs,Finance Systems,Approved,24
+MET-013,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.billing_usage_daily,Ops Analytics,Approved,4
+MET-014,Time to launch — Cloud Operations,Cloud Operations,warehouse.instance_lifecycle,Data Platform,Approved,24
+MET-015,Usage billing exceptions — Finance,Finance,warehouse.tooling_requests,Finance Systems,Approved,24
+MET-016,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.reporting_runs,Ops Analytics,Approved,4
+MET-017,Executive dashboard adoption — Customer Success,Customer Success,warehouse.billing_usage_daily,Data Platform,Approved,24
+MET-018,Request backlog aging — People Operations,People Operations,warehouse.instance_lifecycle,Finance Systems,Approved,24
+MET-019,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.tooling_requests,Ops Analytics,Approved,4
+MET-020,Time to launch — Cloud Operations,Cloud Operations,warehouse.reporting_runs,Data Platform,Approved,24
+MET-021,Usage billing exceptions — Finance,Finance,warehouse.billing_usage_daily,Finance Systems,Approved,24
+MET-022,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.instance_lifecycle,Ops Analytics,Approved,4
+MET-023,Executive dashboard adoption — Customer Success,Customer Success,warehouse.tooling_requests,Data Platform,Approved,24
+MET-024,Request backlog aging — People Operations,People Operations,warehouse.reporting_runs,Finance Systems,Approved,24
+MET-025,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.billing_usage_daily,Ops Analytics,Approved,4
+MET-026,Time to launch — Cloud Operations,Cloud Operations,warehouse.instance_lifecycle,Data Platform,Approved,24
+MET-027,Usage billing exceptions — Finance,Finance,warehouse.tooling_requests,Finance Systems,Approved,24
+MET-028,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.reporting_runs,Ops Analytics,Draft,4
+MET-029,Executive dashboard adoption — Customer Success,Customer Success,warehouse.billing_usage_daily,Data Platform,Draft,24
+MET-030,Request backlog aging — People Operations,People Operations,warehouse.instance_lifecycle,Finance Systems,Draft,24
+MET-031,GPU-hour utilization — Revenue Operations,Revenue Operations,warehouse.tooling_requests,Ops Analytics,Draft,4
+MET-032,Time to launch — Cloud Operations,Cloud Operations,warehouse.reporting_runs,Data Platform,Draft,24
+MET-033,Usage billing exceptions — Finance,Finance,warehouse.billing_usage_daily,Finance Systems,Draft,24
+MET-034,Manual reporting hours — Go-to-Market,Go-to-Market,warehouse.instance_lifecycle,Ops Analytics,Draft,4
+MET-035,Executive dashboard adoption — Customer Success,Customer Success,warehouse.tooling_requests,Data Platform,Draft,24
+MET-036,Request backlog aging — People Operations,People Operations,warehouse.reporting_runs,Finance Systems,Draft,24

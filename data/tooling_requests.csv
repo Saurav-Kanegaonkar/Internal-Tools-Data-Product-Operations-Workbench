@@ -1,0 +1,241 @@
+request_id,opened_date,request_type,requesting_team,impact_score,effort_score,manual_hours_week,status,age_days,recommended_delivery
+REQ-001,2026-04-01,Metric definition,Revenue Operations,5,3,3.3,Backlog,13,No-code / scripting
+REQ-002,2026-04-01,Dashboard drill-down,Cloud Operations,4,2,7.1,Resolved,7,Analytics engineering
+REQ-003,2026-04-02,Spreadsheet automation,Finance,5,3,13.5,Resolved,20,AI-assisted prototype
+REQ-004,2026-04-02,Data quality fix,Go-to-Market,4,4,13.8,Resolved,17,Data platform
+REQ-005,2026-04-03,Agent opportunity,Customer Success,3,2,14.8,Resolved,39,No-code / scripting
+REQ-006,2026-04-03,Metric definition,People Operations,5,3,4.0,Resolved,2,No-code / scripting
+REQ-007,2026-04-04,Dashboard drill-down,Revenue Operations,4,2,11.5,Backlog,30,Analytics engineering
+REQ-008,2026-04-04,Spreadsheet automation,Cloud Operations,5,3,13.6,Resolved,18,AI-assisted prototype
+REQ-009,2026-04-05,Data quality fix,Finance,4,4,11.5,Resolved,40,Data platform
+REQ-010,2026-04-05,Agent opportunity,Go-to-Market,3,2,16.8,Resolved,31,No-code / scripting
+REQ-011,2026-04-06,Metric definition,Customer Success,5,3,1.9,Resolved,23,No-code / scripting
+REQ-012,2026-04-06,Dashboard drill-down,People Operations,4,2,9.5,Resolved,13,Analytics engineering
+REQ-013,2026-04-07,Spreadsheet automation,Revenue Operations,5,3,11.6,Backlog,19,AI-assisted prototype
+REQ-014,2026-04-07,Data quality fix,Cloud Operations,4,4,15.1,Resolved,35,Data platform
+REQ-015,2026-04-08,Agent opportunity,Finance,3,2,16.4,Resolved,38,No-code / scripting
+REQ-016,2026-04-08,Metric definition,Go-to-Market,5,3,6.3,Resolved,20,No-code / scripting
+REQ-017,2026-04-09,Dashboard drill-down,Customer Success,4,2,7.6,Resolved,19,Analytics engineering
+REQ-018,2026-04-09,Spreadsheet automation,People Operations,5,3,14.8,Resolved,30,AI-assisted prototype
+REQ-019,2026-04-10,Data quality fix,Revenue Operations,4,4,17.0,Backlog,31,Data platform
+REQ-020,2026-04-10,Agent opportunity,Cloud Operations,3,2,15.1,Resolved,34,No-code / scripting
+REQ-021,2026-04-11,Metric definition,Finance,5,3,5.5,Resolved,17,No-code / scripting
+REQ-022,2026-04-11,Dashboard drill-down,Go-to-Market,4,2,11.6,Resolved,22,Analytics engineering
+REQ-023,2026-04-12,Spreadsheet automation,Customer Success,5,3,13.6,Resolved,28,AI-assisted prototype
+REQ-024,2026-04-12,Data quality fix,People Operations,4,4,14.3,Resolved,24,Data platform
+REQ-025,2026-04-13,Agent opportunity,Revenue Operations,3,2,17.7,Backlog,38,No-code / scripting
+REQ-026,2026-04-13,Metric definition,Cloud Operations,5,3,7.7,Resolved,8,No-code / scripting
+REQ-027,2026-04-14,Dashboard drill-down,Finance,4,2,8.9,Resolved,21,Analytics engineering
+REQ-028,2026-04-14,Spreadsheet automation,Go-to-Market,5,3,10.7,Resolved,40,AI-assisted prototype
+REQ-029,2026-04-15,Data quality fix,Customer Success,4,4,15.6,Resolved,16,Data platform
+REQ-030,2026-04-15,Agent opportunity,People Operations,3,2,14.4,Resolved,44,No-code / scripting
+REQ-031,2026-04-16,Metric definition,Revenue Operations,5,3,3.7,Backlog,23,No-code / scripting
+REQ-032,2026-04-16,Dashboard drill-down,Cloud Operations,4,2,7.7,Resolved,19,Analytics engineering
+REQ-033,2026-04-17,Spreadsheet automation,Finance,5,3,13.2,Resolved,25,AI-assisted prototype
+REQ-034,2026-04-17,Data quality fix,Go-to-Market,4,4,14.5,Resolved,20,Data platform
+REQ-035,2026-04-18,Agent opportunity,Customer Success,3,2,16.7,Resolved,42,No-code / scripting
+REQ-036,2026-04-18,Metric definition,People Operations,5,3,4.1,Resolved,4,No-code / scripting
+REQ-037,2026-04-19,Dashboard drill-down,Revenue Operations,4,2,10.1,Backlog,11,Analytics engineering
+REQ-038,2026-04-19,Spreadsheet automation,Cloud Operations,5,3,10.8,Resolved,23,AI-assisted prototype
+REQ-039,2026-04-20,Data quality fix,Finance,4,4,17.7,Resolved,25,Data platform
+REQ-040,2026-04-20,Agent opportunity,Go-to-Market,3,2,19.7,Resolved,41,No-code / scripting
+REQ-041,2026-04-21,Metric definition,Customer Success,5,3,4.5,Resolved,10,No-code / scripting
+REQ-042,2026-04-21,Dashboard drill-down,People Operations,4,2,6.5,Resolved,8,Analytics engineering
+REQ-043,2026-04-22,Spreadsheet automation,Revenue Operations,5,3,9.8,Backlog,15,AI-assisted prototype
+REQ-044,2026-04-22,Data quality fix,Cloud Operations,4,4,14.9,Resolved,34,Data platform
+REQ-045,2026-04-23,Agent opportunity,Finance,3,2,14.1,Resolved,26,No-code / scripting
+REQ-046,2026-04-23,Metric definition,Go-to-Market,5,3,4.8,Resolved,14,No-code / scripting
+REQ-047,2026-04-24,Dashboard drill-down,Customer Success,4,2,9.6,Resolved,19,Analytics engineering
+REQ-048,2026-04-24,Spreadsheet automation,People Operations,5,3,7.3,Resolved,18,AI-assisted prototype
+REQ-049,2026-04-25,Data quality fix,Revenue Operations,4,4,16.8,Backlog,37,Data platform
+REQ-050,2026-04-25,Agent opportunity,Cloud Operations,3,2,19.6,Resolved,30,No-code / scripting
+REQ-051,2026-04-26,Metric definition,Finance,5,3,9.8,Resolved,19,No-code / scripting
+REQ-052,2026-04-26,Dashboard drill-down,Go-to-Market,4,2,8.6,Resolved,14,Analytics engineering
+REQ-053,2026-04-27,Spreadsheet automation,Customer Success,5,3,13.5,Resolved,13,AI-assisted prototype
+REQ-054,2026-04-27,Data quality fix,People Operations,4,4,14.0,Resolved,37,Data platform
+REQ-055,2026-04-28,Agent opportunity,Revenue Operations,3,2,14.8,Backlog,29,No-code / scripting
+REQ-056,2026-04-28,Metric definition,Cloud Operations,5,3,5.0,Resolved,8,No-code / scripting
+REQ-057,2026-04-29,Dashboard drill-down,Finance,4,2,6.9,Resolved,8,Analytics engineering
+REQ-058,2026-04-29,Spreadsheet automation,Go-to-Market,5,3,9.8,Resolved,34,AI-assisted prototype
+REQ-059,2026-04-30,Data quality fix,Customer Success,4,4,14.0,Resolved,32,Data platform
+REQ-060,2026-04-30,Agent opportunity,People Operations,3,2,14.4,Resolved,58,No-code / scripting
+REQ-061,2026-05-01,Metric definition,Revenue Operations,5,3,5.0,Backlog,7,No-code / scripting
+REQ-062,2026-05-01,Dashboard drill-down,Cloud Operations,4,2,9.5,Resolved,19,Analytics engineering
+REQ-063,2026-05-02,Spreadsheet automation,Finance,5,3,11.6,Resolved,24,AI-assisted prototype
+REQ-064,2026-05-02,Data quality fix,Go-to-Market,4,4,15.2,Resolved,17,Data platform
+REQ-065,2026-05-03,Agent opportunity,Customer Success,3,2,15.8,Resolved,45,No-code / scripting
+REQ-066,2026-05-03,Metric definition,People Operations,5,3,6.5,Resolved,1,No-code / scripting
+REQ-067,2026-05-04,Dashboard drill-down,Revenue Operations,4,2,6.0,Backlog,19,Analytics engineering
+REQ-068,2026-05-04,Spreadsheet automation,Cloud Operations,5,3,9.2,Resolved,29,AI-assisted prototype
+REQ-069,2026-05-05,Data quality fix,Finance,4,4,13.9,Resolved,33,Data platform
+REQ-070,2026-05-05,Agent opportunity,Go-to-Market,3,2,17.1,Resolved,34,No-code / scripting
+REQ-071,2026-05-06,Metric definition,Customer Success,5,3,4.9,Resolved,6,No-code / scripting
+REQ-072,2026-05-06,Dashboard drill-down,People Operations,4,2,9.4,Resolved,29,Analytics engineering
+REQ-073,2026-05-07,Spreadsheet automation,Revenue Operations,5,3,11.3,Backlog,25,AI-assisted prototype
+REQ-074,2026-05-07,Data quality fix,Cloud Operations,4,4,10.0,Resolved,30,Data platform
+REQ-075,2026-05-08,Agent opportunity,Finance,3,2,15.3,Resolved,30,No-code / scripting
+REQ-076,2026-05-08,Metric definition,Go-to-Market,5,3,4.5,Resolved,11,No-code / scripting
+REQ-077,2026-05-09,Dashboard drill-down,Customer Success,4,2,8.2,Resolved,25,Analytics engineering
+REQ-078,2026-05-09,Spreadsheet automation,People Operations,5,3,12.0,Resolved,15,AI-assisted prototype
+REQ-079,2026-05-10,Data quality fix,Revenue Operations,4,4,13.7,Backlog,22,Data platform
+REQ-080,2026-05-10,Agent opportunity,Cloud Operations,3,2,15.7,Resolved,34,No-code / scripting
+REQ-081,2026-05-11,Metric definition,Finance,5,3,2.4,Resolved,11,No-code / scripting
+REQ-082,2026-05-11,Dashboard drill-down,Go-to-Market,4,2,6.8,Resolved,13,Analytics engineering
+REQ-083,2026-05-12,Spreadsheet automation,Customer Success,5,3,9.4,Resolved,11,AI-assisted prototype
+REQ-084,2026-05-12,Data quality fix,People Operations,4,4,14.1,Resolved,34,Data platform
+REQ-085,2026-05-13,Agent opportunity,Revenue Operations,3,2,17.0,Backlog,36,No-code / scripting
+REQ-086,2026-05-13,Metric definition,Cloud Operations,5,3,5.5,Resolved,17,No-code / scripting
+REQ-087,2026-05-14,Dashboard drill-down,Finance,4,2,11.7,Resolved,8,Analytics engineering
+REQ-088,2026-05-14,Spreadsheet automation,Go-to-Market,5,3,10.6,Resolved,35,AI-assisted prototype
+REQ-089,2026-05-15,Data quality fix,Customer Success,4,4,13.4,Resolved,37,Data platform
+REQ-090,2026-05-15,Agent opportunity,People Operations,3,2,19.1,Resolved,35,No-code / scripting
+REQ-091,2026-05-16,Metric definition,Revenue Operations,5,3,3.8,Backlog,16,No-code / scripting
+REQ-092,2026-05-16,Dashboard drill-down,Cloud Operations,4,2,7.1,Resolved,11,Analytics engineering
+REQ-093,2026-05-17,Spreadsheet automation,Finance,5,3,12.3,Resolved,16,AI-assisted prototype
+REQ-094,2026-05-17,Data quality fix,Go-to-Market,4,4,11.0,Resolved,21,Data platform
+REQ-095,2026-05-18,Agent opportunity,Customer Success,3,2,17.2,Resolved,47,No-code / scripting
+REQ-096,2026-05-18,Metric definition,People Operations,5,3,5.6,Resolved,20,No-code / scripting
+REQ-097,2026-05-19,Dashboard drill-down,Revenue Operations,4,2,7.7,Backlog,26,Analytics engineering
+REQ-098,2026-05-19,Spreadsheet automation,Cloud Operations,5,3,9.9,Resolved,26,AI-assisted prototype
+REQ-099,2026-05-20,Data quality fix,Finance,4,4,11.3,Resolved,41,Data platform
+REQ-100,2026-05-20,Agent opportunity,Go-to-Market,3,2,20.2,Resolved,40,No-code / scripting
+REQ-101,2026-05-21,Metric definition,Customer Success,5,3,2.8,Resolved,12,No-code / scripting
+REQ-102,2026-05-21,Dashboard drill-down,People Operations,4,2,6.8,Resolved,12,Analytics engineering
+REQ-103,2026-05-22,Spreadsheet automation,Revenue Operations,5,3,14.3,Backlog,22,AI-assisted prototype
+REQ-104,2026-05-22,Data quality fix,Cloud Operations,4,4,12.1,Resolved,32,Data platform
+REQ-105,2026-05-23,Agent opportunity,Finance,3,2,18.8,Resolved,35,No-code / scripting
+REQ-106,2026-05-23,Metric definition,Go-to-Market,5,3,10.9,Resolved,21,No-code / scripting
+REQ-107,2026-05-24,Dashboard drill-down,Customer Success,4,2,9.1,Resolved,22,Analytics engineering
+REQ-108,2026-05-24,Spreadsheet automation,People Operations,5,3,8.4,Resolved,28,AI-assisted prototype
+REQ-109,2026-05-25,Data quality fix,Revenue Operations,4,4,13.3,Backlog,30,Data platform
+REQ-110,2026-05-25,Agent opportunity,Cloud Operations,3,2,17.9,Resolved,37,No-code / scripting
+REQ-111,2026-05-26,Metric definition,Finance,5,3,3.1,Resolved,11,No-code / scripting
+REQ-112,2026-05-26,Dashboard drill-down,Go-to-Market,4,2,8.4,Resolved,9,Analytics engineering
+REQ-113,2026-05-27,Spreadsheet automation,Customer Success,5,3,10.7,Resolved,15,AI-assisted prototype
+REQ-114,2026-05-27,Data quality fix,People Operations,4,4,11.0,Resolved,26,Data platform
+REQ-115,2026-05-28,Agent opportunity,Revenue Operations,3,2,17.9,Backlog,32,No-code / scripting
+REQ-116,2026-05-28,Metric definition,Cloud Operations,5,3,1.1,Resolved,3,No-code / scripting
+REQ-117,2026-05-29,Dashboard drill-down,Finance,4,2,7.4,Resolved,17,Analytics engineering
+REQ-118,2026-05-29,Spreadsheet automation,Go-to-Market,5,3,9.3,Resolved,31,AI-assisted prototype
+REQ-119,2026-05-30,Data quality fix,Customer Success,4,4,14.0,Resolved,29,Data platform
+REQ-120,2026-05-30,Agent opportunity,People Operations,3,2,16.7,Resolved,40,No-code / scripting
+REQ-121,2026-05-31,Metric definition,Revenue Operations,5,3,4.9,Backlog,24,No-code / scripting
+REQ-122,2026-05-31,Dashboard drill-down,Cloud Operations,4,2,7.5,Resolved,22,Analytics engineering
+REQ-123,2026-06-01,Spreadsheet automation,Finance,5,3,10.8,Resolved,23,AI-assisted prototype
+REQ-124,2026-06-01,Data quality fix,Go-to-Market,4,4,13.7,Resolved,29,Data platform
+REQ-125,2026-06-02,Agent opportunity,Customer Success,3,2,17.2,Resolved,25,No-code / scripting
+REQ-126,2026-06-02,Metric definition,People Operations,5,3,4.2,Resolved,13,No-code / scripting
+REQ-127,2026-06-03,Dashboard drill-down,Revenue Operations,4,2,7.9,Backlog,17,Analytics engineering
+REQ-128,2026-06-03,Spreadsheet automation,Cloud Operations,5,3,14.0,Resolved,24,AI-assisted prototype
+REQ-129,2026-06-04,Data quality fix,Finance,4,4,16.2,Resolved,37,Data platform
+REQ-130,2026-06-04,Agent opportunity,Go-to-Market,3,2,18.2,Resolved,30,No-code / scripting
+REQ-131,2026-06-05,Metric definition,Customer Success,5,3,5.5,Resolved,4,No-code / scripting
+REQ-132,2026-06-05,Dashboard drill-down,People Operations,4,2,9.4,Resolved,22,Analytics engineering
+REQ-133,2026-06-06,Spreadsheet automation,Revenue Operations,5,3,8.6,Backlog,31,AI-assisted prototype
+REQ-134,2026-06-06,Data quality fix,Cloud Operations,4,4,14.5,Resolved,32,Data platform
+REQ-135,2026-06-07,Agent opportunity,Finance,3,2,19.6,Resolved,32,No-code / scripting
+REQ-136,2026-06-07,Metric definition,Go-to-Market,5,3,6.3,Resolved,9,No-code / scripting
+REQ-137,2026-06-08,Dashboard drill-down,Customer Success,4,2,7.7,Resolved,23,Analytics engineering
+REQ-138,2026-06-08,Spreadsheet automation,People Operations,5,3,9.5,Resolved,29,AI-assisted prototype
+REQ-139,2026-06-09,Data quality fix,Revenue Operations,4,4,15.8,Backlog,18,Data platform
+REQ-140,2026-06-09,Agent opportunity,Cloud Operations,3,2,19.4,Resolved,38,No-code / scripting
+REQ-141,2026-06-10,Metric definition,Finance,5,3,5.0,Resolved,10,No-code / scripting
+REQ-142,2026-06-10,Dashboard drill-down,Go-to-Market,4,2,6.8,Resolved,33,Analytics engineering
+REQ-143,2026-06-11,Spreadsheet automation,Customer Success,5,3,9.7,Resolved,31,AI-assisted prototype
+REQ-144,2026-06-11,Data quality fix,People Operations,4,4,16.2,Resolved,42,Data platform
+REQ-145,2026-06-12,Agent opportunity,Revenue Operations,3,2,20.3,Backlog,30,No-code / scripting
+REQ-146,2026-06-12,Metric definition,Cloud Operations,5,3,4.6,Resolved,8,No-code / scripting
+REQ-147,2026-06-13,Dashboard drill-down,Finance,4,2,5.6,Resolved,10,Analytics engineering
+REQ-148,2026-06-13,Spreadsheet automation,Go-to-Market,5,3,11.6,Resolved,13,AI-assisted prototype
+REQ-149,2026-06-14,Data quality fix,Customer Success,4,4,14.4,Resolved,25,Data platform
+REQ-150,2026-06-14,Agent opportunity,People Operations,3,2,17.2,Resolved,27,No-code / scripting
+REQ-151,2026-06-15,Metric definition,Revenue Operations,5,3,5.9,Backlog,14,No-code / scripting
+REQ-152,2026-06-15,Dashboard drill-down,Cloud Operations,4,2,7.8,Resolved,18,Analytics engineering
+REQ-153,2026-06-16,Spreadsheet automation,Finance,5,3,11.3,Resolved,11,AI-assisted prototype
+REQ-154,2026-06-16,Data quality fix,Go-to-Market,4,4,13.6,Resolved,41,Data platform
+REQ-155,2026-06-17,Agent opportunity,Customer Success,3,2,18.5,Resolved,27,No-code / scripting
+REQ-156,2026-06-17,Metric definition,People Operations,5,3,5.0,Resolved,11,No-code / scripting
+REQ-157,2026-06-18,Dashboard drill-down,Revenue Operations,4,2,8.9,Backlog,16,Analytics engineering
+REQ-158,2026-06-18,Spreadsheet automation,Cloud Operations,5,3,8.5,Resolved,23,AI-assisted prototype
+REQ-159,2026-06-19,Data quality fix,Finance,4,4,12.4,Resolved,30,Data platform
+REQ-160,2026-06-19,Agent opportunity,Go-to-Market,3,2,17.0,Resolved,48,No-code / scripting
+REQ-161,2026-06-20,Metric definition,Customer Success,5,3,6.7,Resolved,19,No-code / scripting
+REQ-162,2026-06-20,Dashboard drill-down,People Operations,4,2,7.8,Resolved,21,Analytics engineering
+REQ-163,2026-06-21,Spreadsheet automation,Revenue Operations,5,3,13.4,Backlog,18,AI-assisted prototype
+REQ-164,2026-06-21,Data quality fix,Cloud Operations,4,4,14.9,Resolved,30,Data platform
+REQ-165,2026-06-22,Agent opportunity,Finance,3,2,16.7,Resolved,39,No-code / scripting
+REQ-166,2026-06-22,Metric definition,Go-to-Market,5,3,5.4,Resolved,15,No-code / scripting
+REQ-167,2026-06-23,Dashboard drill-down,Customer Success,4,2,7.4,Resolved,10,Analytics engineering
+REQ-168,2026-06-23,Spreadsheet automation,People Operations,5,3,13.6,Resolved,17,AI-assisted prototype
+REQ-169,2026-06-24,Data quality fix,Revenue Operations,4,4,14.3,Backlog,24,Data platform
+REQ-170,2026-06-24,Agent opportunity,Cloud Operations,3,2,19.4,Resolved,44,No-code / scripting
+REQ-171,2026-06-25,Metric definition,Finance,5,3,5.9,Resolved,12,No-code / scripting
+REQ-172,2026-06-25,Dashboard drill-down,Go-to-Market,4,2,7.3,Resolved,21,Analytics engineering
+REQ-173,2026-06-26,Spreadsheet automation,Customer Success,5,3,9.4,Resolved,19,AI-assisted prototype
+REQ-174,2026-06-26,Data quality fix,People Operations,4,4,15.5,Resolved,28,Data platform
+REQ-175,2026-06-27,Agent opportunity,Revenue Operations,3,2,17.4,Backlog,33,No-code / scripting
+REQ-176,2026-06-27,Metric definition,Cloud Operations,5,3,5.3,Resolved,13,No-code / scripting
+REQ-177,2026-06-28,Dashboard drill-down,Finance,4,2,8.3,Resolved,28,Analytics engineering
+REQ-178,2026-06-28,Spreadsheet automation,Go-to-Market,5,3,12.8,Resolved,29,AI-assisted prototype
+REQ-179,2026-06-29,Data quality fix,Customer Success,4,4,11.6,Resolved,31,Data platform
+REQ-180,2026-06-29,Agent opportunity,People Operations,3,2,13.8,Resolved,45,No-code / scripting
+REQ-181,2026-06-30,Metric definition,Revenue Operations,5,3,6.6,Backlog,15,No-code / scripting
+REQ-182,2026-06-30,Dashboard drill-down,Cloud Operations,4,2,7.2,Resolved,15,Analytics engineering
+REQ-183,2026-07-01,Spreadsheet automation,Finance,5,3,8.3,Resolved,23,AI-assisted prototype
+REQ-184,2026-07-01,Data quality fix,Go-to-Market,4,4,14.4,Resolved,24,Data platform
+REQ-185,2026-07-02,Agent opportunity,Customer Success,3,2,19.7,Resolved,34,No-code / scripting
+REQ-186,2026-07-02,Metric definition,People Operations,5,3,4.3,Resolved,6,No-code / scripting
+REQ-187,2026-07-03,Dashboard drill-down,Revenue Operations,4,2,5.4,Backlog,12,Analytics engineering
+REQ-188,2026-07-03,Spreadsheet automation,Cloud Operations,5,3,12.1,Resolved,16,AI-assisted prototype
+REQ-189,2026-07-04,Data quality fix,Finance,4,4,14.1,Resolved,25,Data platform
+REQ-190,2026-07-04,Agent opportunity,Go-to-Market,3,2,15.0,Resolved,45,No-code / scripting
+REQ-191,2026-07-05,Metric definition,Customer Success,5,3,7.1,Resolved,11,No-code / scripting
+REQ-192,2026-07-05,Dashboard drill-down,People Operations,4,2,6.6,Resolved,9,Analytics engineering
+REQ-193,2026-07-06,Spreadsheet automation,Revenue Operations,5,3,14.7,Backlog,28,AI-assisted prototype
+REQ-194,2026-07-06,Data quality fix,Cloud Operations,4,4,15.1,Resolved,24,Data platform
+REQ-195,2026-07-07,Agent opportunity,Finance,3,2,20.5,Resolved,35,No-code / scripting
+REQ-196,2026-07-07,Metric definition,Go-to-Market,5,3,5.5,Resolved,1,No-code / scripting
+REQ-197,2026-07-08,Dashboard drill-down,Customer Success,4,2,9.4,Resolved,15,Analytics engineering
+REQ-198,2026-07-08,Spreadsheet automation,People Operations,5,3,10.3,Resolved,14,AI-assisted prototype
+REQ-199,2026-07-09,Data quality fix,Revenue Operations,4,4,14.3,Backlog,18,Data platform
+REQ-200,2026-07-09,Agent opportunity,Cloud Operations,3,2,19.2,Resolved,43,No-code / scripting
+REQ-201,2026-07-10,Metric definition,Finance,5,3,4.8,Resolved,16,No-code / scripting
+REQ-202,2026-07-10,Dashboard drill-down,Go-to-Market,4,2,9.9,Resolved,14,Analytics engineering
+REQ-203,2026-07-11,Spreadsheet automation,Customer Success,5,3,7.7,Resolved,21,AI-assisted prototype
+REQ-204,2026-07-11,Data quality fix,People Operations,4,4,15.5,Resolved,27,Data platform
+REQ-205,2026-07-12,Agent opportunity,Revenue Operations,3,2,13.1,Backlog,31,No-code / scripting
+REQ-206,2026-07-12,Metric definition,Cloud Operations,5,3,5.7,Resolved,4,No-code / scripting
+REQ-207,2026-07-13,Dashboard drill-down,Finance,4,2,8.2,Resolved,19,Analytics engineering
+REQ-208,2026-07-13,Spreadsheet automation,Go-to-Market,5,3,10.1,Resolved,21,AI-assisted prototype
+REQ-209,2026-07-14,Data quality fix,Customer Success,4,4,15.1,Resolved,26,Data platform
+REQ-210,2026-07-14,Agent opportunity,People Operations,3,2,16.2,Resolved,26,No-code / scripting
+REQ-211,2026-07-15,Metric definition,Revenue Operations,5,3,5.2,Backlog,12,No-code / scripting
+REQ-212,2026-07-15,Dashboard drill-down,Cloud Operations,4,2,6.7,Resolved,2,Analytics engineering
+REQ-213,2026-07-16,Spreadsheet automation,Finance,5,3,12.8,Resolved,27,AI-assisted prototype
+REQ-214,2026-07-16,Data quality fix,Go-to-Market,4,4,14.4,Resolved,35,Data platform
+REQ-215,2026-07-17,Agent opportunity,Customer Success,3,2,15.8,Resolved,38,No-code / scripting
+REQ-216,2026-07-17,Metric definition,People Operations,5,3,4.7,Resolved,3,No-code / scripting
+REQ-217,2026-07-18,Dashboard drill-down,Revenue Operations,4,2,6.1,Backlog,20,Analytics engineering
+REQ-218,2026-07-18,Spreadsheet automation,Cloud Operations,5,3,8.2,Resolved,25,AI-assisted prototype
+REQ-219,2026-07-19,Data quality fix,Finance,4,4,11.5,Resolved,26,Data platform
+REQ-220,2026-07-19,Agent opportunity,Go-to-Market,3,2,18.5,Resolved,37,No-code / scripting
+REQ-221,2026-07-20,Metric definition,Customer Success,5,3,6.4,Resolved,11,No-code / scripting
+REQ-222,2026-07-20,Dashboard drill-down,People Operations,4,2,7.2,Resolved,24,Analytics engineering
+REQ-223,2026-07-21,Spreadsheet automation,Revenue Operations,5,3,13.5,Backlog,30,AI-assisted prototype
+REQ-224,2026-07-21,Data quality fix,Cloud Operations,4,4,15.2,Resolved,32,Data platform
+REQ-225,2026-07-22,Agent opportunity,Finance,3,2,21.3,Resolved,46,No-code / scripting
+REQ-226,2026-07-22,Metric definition,Go-to-Market,5,3,6.6,Resolved,9,No-code / scripting
+REQ-227,2026-07-23,Dashboard drill-down,Customer Success,4,2,9.0,Resolved,6,Analytics engineering
+REQ-228,2026-07-23,Spreadsheet automation,People Operations,5,3,11.7,Resolved,22,AI-assisted prototype
+REQ-229,2026-07-24,Data quality fix,Revenue Operations,4,4,15.8,Backlog,24,Data platform
+REQ-230,2026-07-24,Agent opportunity,Cloud Operations,3,2,18.0,Resolved,41,No-code / scripting
+REQ-231,2026-07-25,Metric definition,Finance,5,3,5.3,Resolved,9,No-code / scripting
+REQ-232,2026-07-25,Dashboard drill-down,Go-to-Market,4,2,4.2,Resolved,10,Analytics engineering
+REQ-233,2026-07-26,Spreadsheet automation,Customer Success,5,3,11.8,Resolved,27,AI-assisted prototype
+REQ-234,2026-07-26,Data quality fix,People Operations,4,4,12.6,Resolved,30,Data platform
+REQ-235,2026-07-27,Agent opportunity,Revenue Operations,3,2,17.7,Backlog,29,No-code / scripting
+REQ-236,2026-07-27,Metric definition,Cloud Operations,5,3,6.3,Resolved,24,No-code / scripting
+REQ-237,2026-07-28,Dashboard drill-down,Finance,4,2,8.9,Resolved,22,Analytics engineering
+REQ-238,2026-07-28,Spreadsheet automation,Go-to-Market,5,3,6.6,Resolved,16,AI-assisted prototype
+REQ-239,2026-07-29,Data quality fix,Customer Success,4,4,15.1,Resolved,38,Data platform
+REQ-240,2026-07-29,Agent opportunity,People Operations,3,2,15.7,Resolved,28,No-code / scripting

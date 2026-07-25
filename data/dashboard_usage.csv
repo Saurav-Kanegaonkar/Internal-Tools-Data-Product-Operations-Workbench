@@ -1,0 +1,721 @@
+usage_id,view_date,dashboard,viewer_team,viewer_id,drill_down_used,exported,feedback_score
+USE-0001,2026-04-01,Executive operating review,Revenue Operations,user-000,1,1,4.8
+USE-0002,2026-04-01,Billing health,Cloud Operations,user-001,0,0,4.2
+USE-0003,2026-04-01,Capacity drill-down,Finance,user-002,1,0,3.9
+USE-0004,2026-04-01,Tooling intake,Go-to-Market,user-003,0,1,4.6
+USE-0005,2026-04-01,Executive operating review,Customer Success,user-004,1,0,4.7
+USE-0006,2026-04-01,Billing health,People Operations,user-005,1,0,4.0
+USE-0007,2026-04-01,Capacity drill-down,Revenue Operations,user-006,0,0,2.8
+USE-0008,2026-04-01,Tooling intake,Cloud Operations,user-007,0,0,4.6
+USE-0009,2026-04-01,Executive operating review,Finance,user-008,1,0,3.9
+USE-0010,2026-04-01,Billing health,Go-to-Market,user-009,1,0,5.0
+USE-0011,2026-04-01,Capacity drill-down,Customer Success,user-010,0,0,5
+USE-0012,2026-04-01,Tooling intake,People Operations,user-011,1,1,3.8
+USE-0013,2026-04-02,Executive operating review,Revenue Operations,user-012,0,0,4.3
+USE-0014,2026-04-02,Billing health,Cloud Operations,user-013,1,0,4.2
+USE-0015,2026-04-02,Capacity drill-down,Finance,user-014,0,0,5.0
+USE-0016,2026-04-02,Tooling intake,Go-to-Market,user-015,1,0,3.7
+USE-0017,2026-04-02,Executive operating review,Customer Success,user-016,0,0,3.6
+USE-0018,2026-04-02,Billing health,People Operations,user-017,0,0,4.7
+USE-0019,2026-04-02,Capacity drill-down,Revenue Operations,user-018,1,1,4.5
+USE-0020,2026-04-02,Tooling intake,Cloud Operations,user-019,0,0,4.3
+USE-0021,2026-04-02,Executive operating review,Finance,user-020,1,0,3.8
+USE-0022,2026-04-02,Billing health,Go-to-Market,user-021,0,0,4.2
+USE-0023,2026-04-02,Capacity drill-down,Customer Success,user-022,1,0,5
+USE-0024,2026-04-02,Tooling intake,People Operations,user-023,1,0,4.4
+USE-0025,2026-04-03,Executive operating review,Revenue Operations,user-024,0,0,4.3
+USE-0026,2026-04-03,Billing health,Cloud Operations,user-025,1,0,4.2
+USE-0027,2026-04-03,Capacity drill-down,Finance,user-026,1,1,3.6
+USE-0028,2026-04-03,Tooling intake,Go-to-Market,user-027,1,0,4.0
+USE-0029,2026-04-03,Executive operating review,Customer Success,user-028,0,0,4.2
+USE-0030,2026-04-03,Billing health,People Operations,user-029,0,0,3.7
+USE-0031,2026-04-03,Capacity drill-down,Revenue Operations,user-030,1,0,3.5
+USE-0032,2026-04-03,Tooling intake,Cloud Operations,user-031,1,0,4.3
+USE-0033,2026-04-03,Executive operating review,Finance,user-032,1,1,4.1
+USE-0034,2026-04-03,Billing health,Go-to-Market,user-033,1,0,4.3
+USE-0035,2026-04-03,Capacity drill-down,Customer Success,user-034,1,0,4.6
+USE-0036,2026-04-03,Tooling intake,People Operations,user-035,1,0,5
+USE-0037,2026-04-04,Executive operating review,Revenue Operations,user-036,1,0,5.0
+USE-0038,2026-04-04,Billing health,Cloud Operations,user-037,1,0,3.9
+USE-0039,2026-04-04,Capacity drill-down,Finance,user-038,1,0,3.4
+USE-0040,2026-04-04,Tooling intake,Go-to-Market,user-039,1,0,4.4
+USE-0041,2026-04-04,Executive operating review,Customer Success,user-040,1,0,3.4
+USE-0042,2026-04-04,Billing health,People Operations,user-041,1,0,4.9
+USE-0043,2026-04-04,Capacity drill-down,Revenue Operations,user-042,1,0,5
+USE-0044,2026-04-04,Tooling intake,Cloud Operations,user-043,1,0,3.9
+USE-0045,2026-04-04,Executive operating review,Finance,user-044,1,0,5
+USE-0046,2026-04-04,Billing health,Go-to-Market,user-045,0,0,5
+USE-0047,2026-04-04,Capacity drill-down,Customer Success,user-046,0,0,4.6
+USE-0048,2026-04-04,Tooling intake,People Operations,user-047,0,1,4.4
+USE-0049,2026-04-05,Executive operating review,Revenue Operations,user-048,1,0,5
+USE-0050,2026-04-05,Billing health,Cloud Operations,user-049,1,1,4.0
+USE-0051,2026-04-05,Capacity drill-down,Finance,user-050,1,0,3.8
+USE-0052,2026-04-05,Tooling intake,Go-to-Market,user-051,0,1,3.5
+USE-0053,2026-04-05,Executive operating review,Customer Success,user-052,1,0,3.8
+USE-0054,2026-04-05,Billing health,People Operations,user-053,0,0,2.7
+USE-0055,2026-04-05,Capacity drill-down,Revenue Operations,user-054,0,0,5.0
+USE-0056,2026-04-05,Tooling intake,Cloud Operations,user-055,0,0,3.3
+USE-0057,2026-04-05,Executive operating review,Finance,user-056,0,0,3.9
+USE-0058,2026-04-05,Billing health,Go-to-Market,user-057,1,0,3.6
+USE-0059,2026-04-05,Capacity drill-down,Customer Success,user-058,1,0,3.0
+USE-0060,2026-04-05,Tooling intake,People Operations,user-059,0,0,4.8
+USE-0061,2026-04-06,Executive operating review,Revenue Operations,user-060,0,0,3.8
+USE-0062,2026-04-06,Billing health,Cloud Operations,user-061,1,0,4.4
+USE-0063,2026-04-06,Capacity drill-down,Finance,user-062,1,0,3.8
+USE-0064,2026-04-06,Tooling intake,Go-to-Market,user-063,0,1,2.9
+USE-0065,2026-04-06,Executive operating review,Customer Success,user-064,0,0,4.9
+USE-0066,2026-04-06,Billing health,People Operations,user-065,0,0,3.4
+USE-0067,2026-04-06,Capacity drill-down,Revenue Operations,user-066,0,0,3.5
+USE-0068,2026-04-06,Tooling intake,Cloud Operations,user-067,1,0,5
+USE-0069,2026-04-06,Executive operating review,Finance,user-068,1,1,4.3
+USE-0070,2026-04-06,Billing health,Go-to-Market,user-069,1,0,3.7
+USE-0071,2026-04-06,Capacity drill-down,Customer Success,user-070,0,1,3.5
+USE-0072,2026-04-06,Tooling intake,People Operations,user-071,0,0,4.3
+USE-0073,2026-04-07,Executive operating review,Revenue Operations,user-072,1,0,3.9
+USE-0074,2026-04-07,Billing health,Cloud Operations,user-073,0,0,3.9
+USE-0075,2026-04-07,Capacity drill-down,Finance,user-074,1,0,3.7
+USE-0076,2026-04-07,Tooling intake,Go-to-Market,user-075,1,0,3.9
+USE-0077,2026-04-07,Executive operating review,Customer Success,user-076,1,0,4.3
+USE-0078,2026-04-07,Billing health,People Operations,user-077,0,0,4.5
+USE-0079,2026-04-07,Capacity drill-down,Revenue Operations,user-078,0,1,3.9
+USE-0080,2026-04-07,Tooling intake,Cloud Operations,user-079,0,1,3.3
+USE-0081,2026-04-07,Executive operating review,Finance,user-080,1,0,4.2
+USE-0082,2026-04-07,Billing health,Go-to-Market,user-081,0,0,4.5
+USE-0083,2026-04-07,Capacity drill-down,Customer Success,user-082,1,0,3.9
+USE-0084,2026-04-07,Tooling intake,People Operations,user-083,1,0,3.3
+USE-0085,2026-04-08,Executive operating review,Revenue Operations,user-084,0,0,5
+USE-0086,2026-04-08,Billing health,Cloud Operations,user-085,0,0,4.5
+USE-0087,2026-04-08,Capacity drill-down,Finance,user-086,1,0,2.8
+USE-0088,2026-04-08,Tooling intake,Go-to-Market,user-087,1,0,3.7
+USE-0089,2026-04-08,Executive operating review,Customer Success,user-088,0,1,5.0
+USE-0090,2026-04-08,Billing health,People Operations,user-089,0,0,4.4
+USE-0091,2026-04-08,Capacity drill-down,Revenue Operations,user-090,0,0,4.7
+USE-0092,2026-04-08,Tooling intake,Cloud Operations,user-091,0,0,3.8
+USE-0093,2026-04-08,Executive operating review,Finance,user-092,0,1,4.6
+USE-0094,2026-04-08,Billing health,Go-to-Market,user-093,0,0,4.1
+USE-0095,2026-04-08,Capacity drill-down,Customer Success,user-094,0,0,3.5
+USE-0096,2026-04-08,Tooling intake,People Operations,user-095,1,0,4.7
+USE-0097,2026-04-09,Executive operating review,Revenue Operations,user-000,0,0,4.3
+USE-0098,2026-04-09,Billing health,Cloud Operations,user-001,0,1,4.3
+USE-0099,2026-04-09,Capacity drill-down,Finance,user-002,1,0,3.8
+USE-0100,2026-04-09,Tooling intake,Go-to-Market,user-003,1,0,4.6
+USE-0101,2026-04-09,Executive operating review,Customer Success,user-004,1,0,3.8
+USE-0102,2026-04-09,Billing health,People Operations,user-005,0,0,3.8
+USE-0103,2026-04-09,Capacity drill-down,Revenue Operations,user-006,1,0,4.0
+USE-0104,2026-04-09,Tooling intake,Cloud Operations,user-007,0,0,4.6
+USE-0105,2026-04-09,Executive operating review,Finance,user-008,0,0,3.5
+USE-0106,2026-04-09,Billing health,Go-to-Market,user-009,1,0,4.4
+USE-0107,2026-04-09,Capacity drill-down,Customer Success,user-010,1,0,3.3
+USE-0108,2026-04-09,Tooling intake,People Operations,user-011,1,0,3.1
+USE-0109,2026-04-10,Executive operating review,Revenue Operations,user-012,1,0,4.0
+USE-0110,2026-04-10,Billing health,Cloud Operations,user-013,1,0,3.5
+USE-0111,2026-04-10,Capacity drill-down,Finance,user-014,0,0,3.7
+USE-0112,2026-04-10,Tooling intake,Go-to-Market,user-015,1,0,4.1
+USE-0113,2026-04-10,Executive operating review,Customer Success,user-016,1,0,3.6
+USE-0114,2026-04-10,Billing health,People Operations,user-017,1,0,4.1
+USE-0115,2026-04-10,Capacity drill-down,Revenue Operations,user-018,0,1,5.0
+USE-0116,2026-04-10,Tooling intake,Cloud Operations,user-019,1,0,3.7
+USE-0117,2026-04-10,Executive operating review,Finance,user-020,1,0,4.5
+USE-0118,2026-04-10,Billing health,Go-to-Market,user-021,0,0,5
+USE-0119,2026-04-10,Capacity drill-down,Customer Success,user-022,1,0,4.0
+USE-0120,2026-04-10,Tooling intake,People Operations,user-023,1,1,4.4
+USE-0121,2026-04-11,Executive operating review,Revenue Operations,user-024,1,0,4.5
+USE-0122,2026-04-11,Billing health,Cloud Operations,user-025,1,0,3.7
+USE-0123,2026-04-11,Capacity drill-down,Finance,user-026,1,0,4.2
+USE-0124,2026-04-11,Tooling intake,Go-to-Market,user-027,0,0,3.6
+USE-0125,2026-04-11,Executive operating review,Customer Success,user-028,1,0,4.5
+USE-0126,2026-04-11,Billing health,People Operations,user-029,1,1,4.3
+USE-0127,2026-04-11,Capacity drill-down,Revenue Operations,user-030,0,0,4.0
+USE-0128,2026-04-11,Tooling intake,Cloud Operations,user-031,1,0,5
+USE-0129,2026-04-11,Executive operating review,Finance,user-032,1,0,4.6
+USE-0130,2026-04-11,Billing health,Go-to-Market,user-033,0,0,5.0
+USE-0131,2026-04-11,Capacity drill-down,Customer Success,user-034,0,0,3.5
+USE-0132,2026-04-11,Tooling intake,People Operations,user-035,1,0,4.8
+USE-0133,2026-04-12,Executive operating review,Revenue Operations,user-036,1,0,3.2
+USE-0134,2026-04-12,Billing health,Cloud Operations,user-037,0,0,4.4
+USE-0135,2026-04-12,Capacity drill-down,Finance,user-038,1,1,4.3
+USE-0136,2026-04-12,Tooling intake,Go-to-Market,user-039,0,0,4.6
+USE-0137,2026-04-12,Executive operating review,Customer Success,user-040,0,0,3.6
+USE-0138,2026-04-12,Billing health,People Operations,user-041,1,0,3.4
+USE-0139,2026-04-12,Capacity drill-down,Revenue Operations,user-042,1,0,3.4
+USE-0140,2026-04-12,Tooling intake,Cloud Operations,user-043,0,0,5.0
+USE-0141,2026-04-12,Executive operating review,Finance,user-044,1,1,4.7
+USE-0142,2026-04-12,Billing health,Go-to-Market,user-045,0,0,3.1
+USE-0143,2026-04-12,Capacity drill-down,Customer Success,user-046,1,0,4.6
+USE-0144,2026-04-12,Tooling intake,People Operations,user-047,0,0,3.8
+USE-0145,2026-04-13,Executive operating review,Revenue Operations,user-048,0,0,3.5
+USE-0146,2026-04-13,Billing health,Cloud Operations,user-049,1,1,3.6
+USE-0147,2026-04-13,Capacity drill-down,Finance,user-050,0,0,4.4
+USE-0148,2026-04-13,Tooling intake,Go-to-Market,user-051,1,0,3.4
+USE-0149,2026-04-13,Executive operating review,Customer Success,user-052,0,0,4.8
+USE-0150,2026-04-13,Billing health,People Operations,user-053,1,0,4.3
+USE-0151,2026-04-13,Capacity drill-down,Revenue Operations,user-054,1,0,3.7
+USE-0152,2026-04-13,Tooling intake,Cloud Operations,user-055,1,0,3.5
+USE-0153,2026-04-13,Executive operating review,Finance,user-056,0,0,3.8
+USE-0154,2026-04-13,Billing health,Go-to-Market,user-057,1,0,3.9
+USE-0155,2026-04-13,Capacity drill-down,Customer Success,user-058,1,0,4.4
+USE-0156,2026-04-13,Tooling intake,People Operations,user-059,1,0,4.0
+USE-0157,2026-04-14,Executive operating review,Revenue Operations,user-060,0,0,4.0
+USE-0158,2026-04-14,Billing health,Cloud Operations,user-061,0,0,4.2
+USE-0159,2026-04-14,Capacity drill-down,Finance,user-062,0,0,5
+USE-0160,2026-04-14,Tooling intake,Go-to-Market,user-063,1,0,3.7
+USE-0161,2026-04-14,Executive operating review,Customer Success,user-064,1,0,5
+USE-0162,2026-04-14,Billing health,People Operations,user-065,1,0,3.7
+USE-0163,2026-04-14,Capacity drill-down,Revenue Operations,user-066,0,0,4.8
+USE-0164,2026-04-14,Tooling intake,Cloud Operations,user-067,1,0,4.2
+USE-0165,2026-04-14,Executive operating review,Finance,user-068,0,0,3.8
+USE-0166,2026-04-14,Billing health,Go-to-Market,user-069,1,0,4.7
+USE-0167,2026-04-14,Capacity drill-down,Customer Success,user-070,0,1,4.1
+USE-0168,2026-04-14,Tooling intake,People Operations,user-071,1,0,5
+USE-0169,2026-04-15,Executive operating review,Revenue Operations,user-072,1,0,5
+USE-0170,2026-04-15,Billing health,Cloud Operations,user-073,1,0,3.3
+USE-0171,2026-04-15,Capacity drill-down,Finance,user-074,0,0,4.7
+USE-0172,2026-04-15,Tooling intake,Go-to-Market,user-075,0,0,3.9
+USE-0173,2026-04-15,Executive operating review,Customer Success,user-076,1,0,4.5
+USE-0174,2026-04-15,Billing health,People Operations,user-077,0,1,4.7
+USE-0175,2026-04-15,Capacity drill-down,Revenue Operations,user-078,1,0,4.4
+USE-0176,2026-04-15,Tooling intake,Cloud Operations,user-079,1,0,3.6
+USE-0177,2026-04-15,Executive operating review,Finance,user-080,1,0,3.7
+USE-0178,2026-04-15,Billing health,Go-to-Market,user-081,1,0,3.8
+USE-0179,2026-04-15,Capacity drill-down,Customer Success,user-082,1,0,4.2
+USE-0180,2026-04-15,Tooling intake,People Operations,user-083,0,0,4.3
+USE-0181,2026-04-16,Executive operating review,Revenue Operations,user-084,0,1,3.7
+USE-0182,2026-04-16,Billing health,Cloud Operations,user-085,0,0,3.6
+USE-0183,2026-04-16,Capacity drill-down,Finance,user-086,1,0,4.5
+USE-0184,2026-04-16,Tooling intake,Go-to-Market,user-087,1,0,4.5
+USE-0185,2026-04-16,Executive operating review,Customer Success,user-088,0,0,4.0
+USE-0186,2026-04-16,Billing health,People Operations,user-089,1,0,4.0
+USE-0187,2026-04-16,Capacity drill-down,Revenue Operations,user-090,0,0,3.8
+USE-0188,2026-04-16,Tooling intake,Cloud Operations,user-091,0,0,4.5
+USE-0189,2026-04-16,Executive operating review,Finance,user-092,0,0,3.6
+USE-0190,2026-04-16,Billing health,Go-to-Market,user-093,1,0,4.6
+USE-0191,2026-04-16,Capacity drill-down,Customer Success,user-094,0,0,4.2
+USE-0192,2026-04-16,Tooling intake,People Operations,user-095,1,0,4.0
+USE-0193,2026-04-17,Executive operating review,Revenue Operations,user-000,1,1,4.2
+USE-0194,2026-04-17,Billing health,Cloud Operations,user-001,0,0,3.5
+USE-0195,2026-04-17,Capacity drill-down,Finance,user-002,0,1,3.8
+USE-0196,2026-04-17,Tooling intake,Go-to-Market,user-003,0,1,4.0
+USE-0197,2026-04-17,Executive operating review,Customer Success,user-004,1,0,4.6
+USE-0198,2026-04-17,Billing health,People Operations,user-005,1,0,4.3
+USE-0199,2026-04-17,Capacity drill-down,Revenue Operations,user-006,1,1,3.6
+USE-0200,2026-04-17,Tooling intake,Cloud Operations,user-007,0,0,3.4
+USE-0201,2026-04-17,Executive operating review,Finance,user-008,0,0,4.0
+USE-0202,2026-04-17,Billing health,Go-to-Market,user-009,1,1,5
+USE-0203,2026-04-17,Capacity drill-down,Customer Success,user-010,0,0,4.3
+USE-0204,2026-04-17,Tooling intake,People Operations,user-011,0,1,3.7
+USE-0205,2026-04-18,Executive operating review,Revenue Operations,user-012,1,0,4.6
+USE-0206,2026-04-18,Billing health,Cloud Operations,user-013,1,0,4.6
+USE-0207,2026-04-18,Capacity drill-down,Finance,user-014,1,1,4.5
+USE-0208,2026-04-18,Tooling intake,Go-to-Market,user-015,0,0,4.5
+USE-0209,2026-04-18,Executive operating review,Customer Success,user-016,1,1,4.3
+USE-0210,2026-04-18,Billing health,People Operations,user-017,0,0,4.9
+USE-0211,2026-04-18,Capacity drill-down,Revenue Operations,user-018,0,0,4.5
+USE-0212,2026-04-18,Tooling intake,Cloud Operations,user-019,1,0,4.0
+USE-0213,2026-04-18,Executive operating review,Finance,user-020,1,0,3.5
+USE-0214,2026-04-18,Billing health,Go-to-Market,user-021,0,0,4.1
+USE-0215,2026-04-18,Capacity drill-down,Customer Success,user-022,0,0,3.4
+USE-0216,2026-04-18,Tooling intake,People Operations,user-023,1,0,5
+USE-0217,2026-04-19,Executive operating review,Revenue Operations,user-024,1,0,3.9
+USE-0218,2026-04-19,Billing health,Cloud Operations,user-025,1,0,4.6
+USE-0219,2026-04-19,Capacity drill-down,Finance,user-026,1,1,3.7
+USE-0220,2026-04-19,Tooling intake,Go-to-Market,user-027,1,0,4.0
+USE-0221,2026-04-19,Executive operating review,Customer Success,user-028,0,0,5
+USE-0222,2026-04-19,Billing health,People Operations,user-029,0,0,4.2
+USE-0223,2026-04-19,Capacity drill-down,Revenue Operations,user-030,1,0,4.2
+USE-0224,2026-04-19,Tooling intake,Cloud Operations,user-031,1,0,3.6
+USE-0225,2026-04-19,Executive operating review,Finance,user-032,0,0,4.0
+USE-0226,2026-04-19,Billing health,Go-to-Market,user-033,0,0,3.0
+USE-0227,2026-04-19,Capacity drill-down,Customer Success,user-034,1,1,3.9
+USE-0228,2026-04-19,Tooling intake,People Operations,user-035,0,1,3.6
+USE-0229,2026-04-20,Executive operating review,Revenue Operations,user-036,0,0,4.3
+USE-0230,2026-04-20,Billing health,Cloud Operations,user-037,1,0,4.4
+USE-0231,2026-04-20,Capacity drill-down,Finance,user-038,0,0,4.0
+USE-0232,2026-04-20,Tooling intake,Go-to-Market,user-039,1,0,4.7
+USE-0233,2026-04-20,Executive operating review,Customer Success,user-040,0,1,4.1
+USE-0234,2026-04-20,Billing health,People Operations,user-041,1,0,4.9
+USE-0235,2026-04-20,Capacity drill-down,Revenue Operations,user-042,0,1,3.8
+USE-0236,2026-04-20,Tooling intake,Cloud Operations,user-043,1,1,3.7
+USE-0237,2026-04-20,Executive operating review,Finance,user-044,0,0,4.8
+USE-0238,2026-04-20,Billing health,Go-to-Market,user-045,1,0,4.1
+USE-0239,2026-04-20,Capacity drill-down,Customer Success,user-046,0,0,4.1
+USE-0240,2026-04-20,Tooling intake,People Operations,user-047,0,0,4.4
+USE-0241,2026-04-21,Executive operating review,Revenue Operations,user-048,0,0,3.5
+USE-0242,2026-04-21,Billing health,Cloud Operations,user-049,1,1,3.7
+USE-0243,2026-04-21,Capacity drill-down,Finance,user-050,0,0,4.6
+USE-0244,2026-04-21,Tooling intake,Go-to-Market,user-051,0,0,4.3
+USE-0245,2026-04-21,Executive operating review,Customer Success,user-052,1,0,3.9
+USE-0246,2026-04-21,Billing health,People Operations,user-053,1,0,4.2
+USE-0247,2026-04-21,Capacity drill-down,Revenue Operations,user-054,1,0,5
+USE-0248,2026-04-21,Tooling intake,Cloud Operations,user-055,0,0,4.5
+USE-0249,2026-04-21,Executive operating review,Finance,user-056,1,0,5
+USE-0250,2026-04-21,Billing health,Go-to-Market,user-057,1,0,4.0
+USE-0251,2026-04-21,Capacity drill-down,Customer Success,user-058,0,1,3.3
+USE-0252,2026-04-21,Tooling intake,People Operations,user-059,0,0,4.5
+USE-0253,2026-04-22,Executive operating review,Revenue Operations,user-060,1,0,4.7
+USE-0254,2026-04-22,Billing health,Cloud Operations,user-061,0,0,4.7
+USE-0255,2026-04-22,Capacity drill-down,Finance,user-062,0,0,4.2
+USE-0256,2026-04-22,Tooling intake,Go-to-Market,user-063,0,0,3.8
+USE-0257,2026-04-22,Executive operating review,Customer Success,user-064,0,0,4.8
+USE-0258,2026-04-22,Billing health,People Operations,user-065,0,0,3.8
+USE-0259,2026-04-22,Capacity drill-down,Revenue Operations,user-066,1,0,4.8
+USE-0260,2026-04-22,Tooling intake,Cloud Operations,user-067,0,0,4.9
+USE-0261,2026-04-22,Executive operating review,Finance,user-068,0,0,4.9
+USE-0262,2026-04-22,Billing health,Go-to-Market,user-069,1,0,3.8
+USE-0263,2026-04-22,Capacity drill-down,Customer Success,user-070,1,0,3.1
+USE-0264,2026-04-22,Tooling intake,People Operations,user-071,1,0,4.4
+USE-0265,2026-04-23,Executive operating review,Revenue Operations,user-072,1,0,4.6
+USE-0266,2026-04-23,Billing health,Cloud Operations,user-073,1,1,4.7
+USE-0267,2026-04-23,Capacity drill-down,Finance,user-074,0,0,4.5
+USE-0268,2026-04-23,Tooling intake,Go-to-Market,user-075,0,0,4.3
+USE-0269,2026-04-23,Executive operating review,Customer Success,user-076,0,0,4.6
+USE-0270,2026-04-23,Billing health,People Operations,user-077,1,0,3.9
+USE-0271,2026-04-23,Capacity drill-down,Revenue Operations,user-078,0,0,5
+USE-0272,2026-04-23,Tooling intake,Cloud Operations,user-079,0,1,4.5
+USE-0273,2026-04-23,Executive operating review,Finance,user-080,0,0,3.9
+USE-0274,2026-04-23,Billing health,Go-to-Market,user-081,1,0,4.4
+USE-0275,2026-04-23,Capacity drill-down,Customer Success,user-082,1,0,2.9
+USE-0276,2026-04-23,Tooling intake,People Operations,user-083,1,0,3.7
+USE-0277,2026-04-24,Executive operating review,Revenue Operations,user-084,1,0,3.4
+USE-0278,2026-04-24,Billing health,Cloud Operations,user-085,0,1,4.6
+USE-0279,2026-04-24,Capacity drill-down,Finance,user-086,0,0,4.4
+USE-0280,2026-04-24,Tooling intake,Go-to-Market,user-087,0,0,5
+USE-0281,2026-04-24,Executive operating review,Customer Success,user-088,0,0,4.8
+USE-0282,2026-04-24,Billing health,People Operations,user-089,1,0,4.1
+USE-0283,2026-04-24,Capacity drill-down,Revenue Operations,user-090,1,0,3.8
+USE-0284,2026-04-24,Tooling intake,Cloud Operations,user-091,1,0,4.6
+USE-0285,2026-04-24,Executive operating review,Finance,user-092,0,0,5
+USE-0286,2026-04-24,Billing health,Go-to-Market,user-093,0,0,4.6
+USE-0287,2026-04-24,Capacity drill-down,Customer Success,user-094,1,0,3.9
+USE-0288,2026-04-24,Tooling intake,People Operations,user-095,0,1,4.3
+USE-0289,2026-04-25,Executive operating review,Revenue Operations,user-000,0,0,5
+USE-0290,2026-04-25,Billing health,Cloud Operations,user-001,1,0,3.4
+USE-0291,2026-04-25,Capacity drill-down,Finance,user-002,1,1,4.1
+USE-0292,2026-04-25,Tooling intake,Go-to-Market,user-003,0,0,4.4
+USE-0293,2026-04-25,Executive operating review,Customer Success,user-004,0,0,4.4
+USE-0294,2026-04-25,Billing health,People Operations,user-005,1,0,4.9
+USE-0295,2026-04-25,Capacity drill-down,Revenue Operations,user-006,0,0,4.6
+USE-0296,2026-04-25,Tooling intake,Cloud Operations,user-007,0,0,4.3
+USE-0297,2026-04-25,Executive operating review,Finance,user-008,1,0,4.8
+USE-0298,2026-04-25,Billing health,Go-to-Market,user-009,1,0,3.3
+USE-0299,2026-04-25,Capacity drill-down,Customer Success,user-010,1,0,4.9
+USE-0300,2026-04-25,Tooling intake,People Operations,user-011,0,0,4.8
+USE-0301,2026-04-26,Executive operating review,Revenue Operations,user-012,0,0,4.3
+USE-0302,2026-04-26,Billing health,Cloud Operations,user-013,1,0,4.0
+USE-0303,2026-04-26,Capacity drill-down,Finance,user-014,0,0,3.6
+USE-0304,2026-04-26,Tooling intake,Go-to-Market,user-015,0,0,4.1
+USE-0305,2026-04-26,Executive operating review,Customer Success,user-016,0,1,4.1
+USE-0306,2026-04-26,Billing health,People Operations,user-017,1,0,5
+USE-0307,2026-04-26,Capacity drill-down,Revenue Operations,user-018,0,0,4.0
+USE-0308,2026-04-26,Tooling intake,Cloud Operations,user-019,1,0,5.0
+USE-0309,2026-04-26,Executive operating review,Finance,user-020,0,0,4.5
+USE-0310,2026-04-26,Billing health,Go-to-Market,user-021,0,0,4.3
+USE-0311,2026-04-26,Capacity drill-down,Customer Success,user-022,0,0,3.9
+USE-0312,2026-04-26,Tooling intake,People Operations,user-023,1,0,4.4
+USE-0313,2026-04-27,Executive operating review,Revenue Operations,user-024,0,0,5.0
+USE-0314,2026-04-27,Billing health,Cloud Operations,user-025,0,0,3.9
+USE-0315,2026-04-27,Capacity drill-down,Finance,user-026,0,0,3.8
+USE-0316,2026-04-27,Tooling intake,Go-to-Market,user-027,0,0,5
+USE-0317,2026-04-27,Executive operating review,Customer Success,user-028,0,0,5
+USE-0318,2026-04-27,Billing health,People Operations,user-029,0,0,4.1
+USE-0319,2026-04-27,Capacity drill-down,Revenue Operations,user-030,1,0,4.4
+USE-0320,2026-04-27,Tooling intake,Cloud Operations,user-031,1,0,4.2
+USE-0321,2026-04-27,Executive operating review,Finance,user-032,1,0,4.8
+USE-0322,2026-04-27,Billing health,Go-to-Market,user-033,1,0,4.4
+USE-0323,2026-04-27,Capacity drill-down,Customer Success,user-034,0,0,4.4
+USE-0324,2026-04-27,Tooling intake,People Operations,user-035,0,0,3.8
+USE-0325,2026-04-28,Executive operating review,Revenue Operations,user-036,0,0,4.0
+USE-0326,2026-04-28,Billing health,Cloud Operations,user-037,0,1,4.1
+USE-0327,2026-04-28,Capacity drill-down,Finance,user-038,1,0,4.7
+USE-0328,2026-04-28,Tooling intake,Go-to-Market,user-039,1,0,3.0
+USE-0329,2026-04-28,Executive operating review,Customer Success,user-040,0,1,4.9
+USE-0330,2026-04-28,Billing health,People Operations,user-041,0,0,5
+USE-0331,2026-04-28,Capacity drill-down,Revenue Operations,user-042,0,0,4.6
+USE-0332,2026-04-28,Tooling intake,Cloud Operations,user-043,1,1,3.8
+USE-0333,2026-04-28,Executive operating review,Finance,user-044,0,0,4.2
+USE-0334,2026-04-28,Billing health,Go-to-Market,user-045,1,1,4.1
+USE-0335,2026-04-28,Capacity drill-down,Customer Success,user-046,0,0,4.2
+USE-0336,2026-04-28,Tooling intake,People Operations,user-047,1,0,4.4
+USE-0337,2026-04-29,Executive operating review,Revenue Operations,user-048,1,0,3.1
+USE-0338,2026-04-29,Billing health,Cloud Operations,user-049,0,0,4.4
+USE-0339,2026-04-29,Capacity drill-down,Finance,user-050,0,0,4.0
+USE-0340,2026-04-29,Tooling intake,Go-to-Market,user-051,1,1,4.4
+USE-0341,2026-04-29,Executive operating review,Customer Success,user-052,0,0,4.6
+USE-0342,2026-04-29,Billing health,People Operations,user-053,0,0,4.6
+USE-0343,2026-04-29,Capacity drill-down,Revenue Operations,user-054,0,0,4.0
+USE-0344,2026-04-29,Tooling intake,Cloud Operations,user-055,1,0,3.8
+USE-0345,2026-04-29,Executive operating review,Finance,user-056,0,0,4.4
+USE-0346,2026-04-29,Billing health,Go-to-Market,user-057,0,0,4.5
+USE-0347,2026-04-29,Capacity drill-down,Customer Success,user-058,0,0,3.9
+USE-0348,2026-04-29,Tooling intake,People Operations,user-059,0,0,4.0
+USE-0349,2026-04-30,Executive operating review,Revenue Operations,user-060,0,0,3.8
+USE-0350,2026-04-30,Billing health,Cloud Operations,user-061,0,0,5.0
+USE-0351,2026-04-30,Capacity drill-down,Finance,user-062,0,0,4.5
+USE-0352,2026-04-30,Tooling intake,Go-to-Market,user-063,0,1,5
+USE-0353,2026-04-30,Executive operating review,Customer Success,user-064,0,0,2.8
+USE-0354,2026-04-30,Billing health,People Operations,user-065,1,0,3.8
+USE-0355,2026-04-30,Capacity drill-down,Revenue Operations,user-066,0,0,3.3
+USE-0356,2026-04-30,Tooling intake,Cloud Operations,user-067,1,0,4.7
+USE-0357,2026-04-30,Executive operating review,Finance,user-068,1,0,4.2
+USE-0358,2026-04-30,Billing health,Go-to-Market,user-069,1,0,4.2
+USE-0359,2026-04-30,Capacity drill-down,Customer Success,user-070,1,0,5
+USE-0360,2026-04-30,Tooling intake,People Operations,user-071,0,1,3.9
+USE-0361,2026-05-01,Executive operating review,Revenue Operations,user-072,1,0,3.3
+USE-0362,2026-05-01,Billing health,Cloud Operations,user-073,0,0,4.4
+USE-0363,2026-05-01,Capacity drill-down,Finance,user-074,1,0,5.0
+USE-0364,2026-05-01,Tooling intake,Go-to-Market,user-075,1,0,3.3
+USE-0365,2026-05-01,Executive operating review,Customer Success,user-076,0,0,3.7
+USE-0366,2026-05-01,Billing health,People Operations,user-077,0,0,4.1
+USE-0367,2026-05-01,Capacity drill-down,Revenue Operations,user-078,0,0,4.7
+USE-0368,2026-05-01,Tooling intake,Cloud Operations,user-079,0,0,4.4
+USE-0369,2026-05-01,Executive operating review,Finance,user-080,0,1,4.3
+USE-0370,2026-05-01,Billing health,Go-to-Market,user-081,1,0,4.3
+USE-0371,2026-05-01,Capacity drill-down,Customer Success,user-082,0,1,4.7
+USE-0372,2026-05-01,Tooling intake,People Operations,user-083,0,0,4.1
+USE-0373,2026-05-02,Executive operating review,Revenue Operations,user-084,1,0,4.0
+USE-0374,2026-05-02,Billing health,Cloud Operations,user-085,1,0,3.9
+USE-0375,2026-05-02,Capacity drill-down,Finance,user-086,0,0,4.3
+USE-0376,2026-05-02,Tooling intake,Go-to-Market,user-087,1,0,3.8
+USE-0377,2026-05-02,Executive operating review,Customer Success,user-088,1,1,4.4
+USE-0378,2026-05-02,Billing health,People Operations,user-089,1,0,4.7
+USE-0379,2026-05-02,Capacity drill-down,Revenue Operations,user-090,1,0,4.1
+USE-0380,2026-05-02,Tooling intake,Cloud Operations,user-091,1,0,4.0
+USE-0381,2026-05-02,Executive operating review,Finance,user-092,1,1,3.6
+USE-0382,2026-05-02,Billing health,Go-to-Market,user-093,0,0,4.0
+USE-0383,2026-05-02,Capacity drill-down,Customer Success,user-094,1,0,4.1
+USE-0384,2026-05-02,Tooling intake,People Operations,user-095,0,1,4.0
+USE-0385,2026-05-03,Executive operating review,Revenue Operations,user-000,0,0,4.7
+USE-0386,2026-05-03,Billing health,Cloud Operations,user-001,1,1,4.1
+USE-0387,2026-05-03,Capacity drill-down,Finance,user-002,0,0,4.2
+USE-0388,2026-05-03,Tooling intake,Go-to-Market,user-003,1,0,4.2
+USE-0389,2026-05-03,Executive operating review,Customer Success,user-004,0,0,3.7
+USE-0390,2026-05-03,Billing health,People Operations,user-005,0,0,4.8
+USE-0391,2026-05-03,Capacity drill-down,Revenue Operations,user-006,1,0,4.6
+USE-0392,2026-05-03,Tooling intake,Cloud Operations,user-007,0,0,3.9
+USE-0393,2026-05-03,Executive operating review,Finance,user-008,1,0,4.9
+USE-0394,2026-05-03,Billing health,Go-to-Market,user-009,0,0,3.8
+USE-0395,2026-05-03,Capacity drill-down,Customer Success,user-010,0,0,4.6
+USE-0396,2026-05-03,Tooling intake,People Operations,user-011,0,1,4.3
+USE-0397,2026-05-04,Executive operating review,Revenue Operations,user-012,0,0,3.0
+USE-0398,2026-05-04,Billing health,Cloud Operations,user-013,1,0,4.6
+USE-0399,2026-05-04,Capacity drill-down,Finance,user-014,1,0,4.8
+USE-0400,2026-05-04,Tooling intake,Go-to-Market,user-015,0,0,3.5
+USE-0401,2026-05-04,Executive operating review,Customer Success,user-016,1,0,4.0
+USE-0402,2026-05-04,Billing health,People Operations,user-017,0,0,3.8
+USE-0403,2026-05-04,Capacity drill-down,Revenue Operations,user-018,0,0,3.5
+USE-0404,2026-05-04,Tooling intake,Cloud Operations,user-019,1,0,4.6
+USE-0405,2026-05-04,Executive operating review,Finance,user-020,0,0,3.5
+USE-0406,2026-05-04,Billing health,Go-to-Market,user-021,1,0,4.3
+USE-0407,2026-05-04,Capacity drill-down,Customer Success,user-022,1,1,4.3
+USE-0408,2026-05-04,Tooling intake,People Operations,user-023,0,0,4.3
+USE-0409,2026-05-05,Executive operating review,Revenue Operations,user-024,1,0,3.8
+USE-0410,2026-05-05,Billing health,Cloud Operations,user-025,0,0,3.4
+USE-0411,2026-05-05,Capacity drill-down,Finance,user-026,1,0,4.6
+USE-0412,2026-05-05,Tooling intake,Go-to-Market,user-027,1,0,5
+USE-0413,2026-05-05,Executive operating review,Customer Success,user-028,1,0,4.5
+USE-0414,2026-05-05,Billing health,People Operations,user-029,1,0,4.6
+USE-0415,2026-05-05,Capacity drill-down,Revenue Operations,user-030,0,0,3.3
+USE-0416,2026-05-05,Tooling intake,Cloud Operations,user-031,1,0,5
+USE-0417,2026-05-05,Executive operating review,Finance,user-032,0,0,3.4
+USE-0418,2026-05-05,Billing health,Go-to-Market,user-033,1,0,4.2
+USE-0419,2026-05-05,Capacity drill-down,Customer Success,user-034,1,0,4.6
+USE-0420,2026-05-05,Tooling intake,People Operations,user-035,0,0,3.9
+USE-0421,2026-05-06,Executive operating review,Revenue Operations,user-036,0,0,4.8
+USE-0422,2026-05-06,Billing health,Cloud Operations,user-037,0,0,4.3
+USE-0423,2026-05-06,Capacity drill-down,Finance,user-038,1,0,4.6
+USE-0424,2026-05-06,Tooling intake,Go-to-Market,user-039,1,0,4.6
+USE-0425,2026-05-06,Executive operating review,Customer Success,user-040,0,0,3.6
+USE-0426,2026-05-06,Billing health,People Operations,user-041,0,0,4.4
+USE-0427,2026-05-06,Capacity drill-down,Revenue Operations,user-042,1,0,4.2
+USE-0428,2026-05-06,Tooling intake,Cloud Operations,user-043,1,1,3.8
+USE-0429,2026-05-06,Executive operating review,Finance,user-044,0,0,4.5
+USE-0430,2026-05-06,Billing health,Go-to-Market,user-045,1,0,3.7
+USE-0431,2026-05-06,Capacity drill-down,Customer Success,user-046,0,0,4.1
+USE-0432,2026-05-06,Tooling intake,People Operations,user-047,0,0,4.2
+USE-0433,2026-05-07,Executive operating review,Revenue Operations,user-048,0,0,4.2
+USE-0434,2026-05-07,Billing health,Cloud Operations,user-049,0,0,4.0
+USE-0435,2026-05-07,Capacity drill-down,Finance,user-050,1,0,4.4
+USE-0436,2026-05-07,Tooling intake,Go-to-Market,user-051,0,1,3.8
+USE-0437,2026-05-07,Executive operating review,Customer Success,user-052,0,0,4.2
+USE-0438,2026-05-07,Billing health,People Operations,user-053,0,1,3.9
+USE-0439,2026-05-07,Capacity drill-down,Revenue Operations,user-054,1,0,4.3
+USE-0440,2026-05-07,Tooling intake,Cloud Operations,user-055,0,1,5
+USE-0441,2026-05-07,Executive operating review,Finance,user-056,0,0,5.0
+USE-0442,2026-05-07,Billing health,Go-to-Market,user-057,0,0,3.6
+USE-0443,2026-05-07,Capacity drill-down,Customer Success,user-058,1,0,4.1
+USE-0444,2026-05-07,Tooling intake,People Operations,user-059,0,0,4.8
+USE-0445,2026-05-08,Executive operating review,Revenue Operations,user-060,1,0,3.3
+USE-0446,2026-05-08,Billing health,Cloud Operations,user-061,1,0,5
+USE-0447,2026-05-08,Capacity drill-down,Finance,user-062,1,0,3.9
+USE-0448,2026-05-08,Tooling intake,Go-to-Market,user-063,1,1,3.2
+USE-0449,2026-05-08,Executive operating review,Customer Success,user-064,0,0,3.2
+USE-0450,2026-05-08,Billing health,People Operations,user-065,0,1,4.3
+USE-0451,2026-05-08,Capacity drill-down,Revenue Operations,user-066,1,0,4.6
+USE-0452,2026-05-08,Tooling intake,Cloud Operations,user-067,0,0,4.9
+USE-0453,2026-05-08,Executive operating review,Finance,user-068,0,0,4.8
+USE-0454,2026-05-08,Billing health,Go-to-Market,user-069,0,0,4.3
+USE-0455,2026-05-08,Capacity drill-down,Customer Success,user-070,1,0,3.2
+USE-0456,2026-05-08,Tooling intake,People Operations,user-071,0,1,5
+USE-0457,2026-05-09,Executive operating review,Revenue Operations,user-072,1,0,3.7
+USE-0458,2026-05-09,Billing health,Cloud Operations,user-073,0,1,4.9
+USE-0459,2026-05-09,Capacity drill-down,Finance,user-074,0,0,4.5
+USE-0460,2026-05-09,Tooling intake,Go-to-Market,user-075,1,0,5
+USE-0461,2026-05-09,Executive operating review,Customer Success,user-076,0,0,4.8
+USE-0462,2026-05-09,Billing health,People Operations,user-077,0,0,4.4
+USE-0463,2026-05-09,Capacity drill-down,Revenue Operations,user-078,0,0,3.6
+USE-0464,2026-05-09,Tooling intake,Cloud Operations,user-079,1,0,3.9
+USE-0465,2026-05-09,Executive operating review,Finance,user-080,1,0,5
+USE-0466,2026-05-09,Billing health,Go-to-Market,user-081,1,0,4.8
+USE-0467,2026-05-09,Capacity drill-down,Customer Success,user-082,1,0,5
+USE-0468,2026-05-09,Tooling intake,People Operations,user-083,1,0,3.5
+USE-0469,2026-05-10,Executive operating review,Revenue Operations,user-084,1,0,4.1
+USE-0470,2026-05-10,Billing health,Cloud Operations,user-085,1,0,5
+USE-0471,2026-05-10,Capacity drill-down,Finance,user-086,0,0,4.3
+USE-0472,2026-05-10,Tooling intake,Go-to-Market,user-087,0,0,3.9
+USE-0473,2026-05-10,Executive operating review,Customer Success,user-088,0,1,4.2
+USE-0474,2026-05-10,Billing health,People Operations,user-089,0,0,4.0
+USE-0475,2026-05-10,Capacity drill-down,Revenue Operations,user-090,1,0,3.9
+USE-0476,2026-05-10,Tooling intake,Cloud Operations,user-091,1,0,4.3
+USE-0477,2026-05-10,Executive operating review,Finance,user-092,0,0,4.4
+USE-0478,2026-05-10,Billing health,Go-to-Market,user-093,1,1,3.9
+USE-0479,2026-05-10,Capacity drill-down,Customer Success,user-094,1,0,3.8
+USE-0480,2026-05-10,Tooling intake,People Operations,user-095,1,0,4.1
+USE-0481,2026-05-11,Executive operating review,Revenue Operations,user-000,0,0,5
+USE-0482,2026-05-11,Billing health,Cloud Operations,user-001,1,0,3.7
+USE-0483,2026-05-11,Capacity drill-down,Finance,user-002,0,0,5
+USE-0484,2026-05-11,Tooling intake,Go-to-Market,user-003,0,0,4.6
+USE-0485,2026-05-11,Executive operating review,Customer Success,user-004,0,0,3.7
+USE-0486,2026-05-11,Billing health,People Operations,user-005,1,0,3.8
+USE-0487,2026-05-11,Capacity drill-down,Revenue Operations,user-006,1,1,4.2
+USE-0488,2026-05-11,Tooling intake,Cloud Operations,user-007,1,0,3.7
+USE-0489,2026-05-11,Executive operating review,Finance,user-008,0,0,4.1
+USE-0490,2026-05-11,Billing health,Go-to-Market,user-009,0,0,4.3
+USE-0491,2026-05-11,Capacity drill-down,Customer Success,user-010,0,0,5
+USE-0492,2026-05-11,Tooling intake,People Operations,user-011,0,0,4.0
+USE-0493,2026-05-12,Executive operating review,Revenue Operations,user-012,1,0,5
+USE-0494,2026-05-12,Billing health,Cloud Operations,user-013,1,0,4.4
+USE-0495,2026-05-12,Capacity drill-down,Finance,user-014,0,0,4.5
+USE-0496,2026-05-12,Tooling intake,Go-to-Market,user-015,0,0,4.7
+USE-0497,2026-05-12,Executive operating review,Customer Success,user-016,0,0,4.9
+USE-0498,2026-05-12,Billing health,People Operations,user-017,0,0,4.6
+USE-0499,2026-05-12,Capacity drill-down,Revenue Operations,user-018,0,0,3.6
+USE-0500,2026-05-12,Tooling intake,Cloud Operations,user-019,1,0,4.4
+USE-0501,2026-05-12,Executive operating review,Finance,user-020,1,0,3.4
+USE-0502,2026-05-12,Billing health,Go-to-Market,user-021,1,0,5
+USE-0503,2026-05-12,Capacity drill-down,Customer Success,user-022,0,0,4.2
+USE-0504,2026-05-12,Tooling intake,People Operations,user-023,1,0,4.3
+USE-0505,2026-05-13,Executive operating review,Revenue Operations,user-024,0,0,4.7
+USE-0506,2026-05-13,Billing health,Cloud Operations,user-025,1,1,4.6
+USE-0507,2026-05-13,Capacity drill-down,Finance,user-026,0,1,3.8
+USE-0508,2026-05-13,Tooling intake,Go-to-Market,user-027,0,0,4.1
+USE-0509,2026-05-13,Executive operating review,Customer Success,user-028,0,0,4.1
+USE-0510,2026-05-13,Billing health,People Operations,user-029,1,0,3.1
+USE-0511,2026-05-13,Capacity drill-down,Revenue Operations,user-030,1,0,5
+USE-0512,2026-05-13,Tooling intake,Cloud Operations,user-031,1,0,4.3
+USE-0513,2026-05-13,Executive operating review,Finance,user-032,1,0,3.5
+USE-0514,2026-05-13,Billing health,Go-to-Market,user-033,1,1,4.0
+USE-0515,2026-05-13,Capacity drill-down,Customer Success,user-034,0,0,4.5
+USE-0516,2026-05-13,Tooling intake,People Operations,user-035,1,0,3.6
+USE-0517,2026-05-14,Executive operating review,Revenue Operations,user-036,1,0,4.9
+USE-0518,2026-05-14,Billing health,Cloud Operations,user-037,1,0,4.2
+USE-0519,2026-05-14,Capacity drill-down,Finance,user-038,1,0,4.3
+USE-0520,2026-05-14,Tooling intake,Go-to-Market,user-039,1,0,3.8
+USE-0521,2026-05-14,Executive operating review,Customer Success,user-040,0,0,5
+USE-0522,2026-05-14,Billing health,People Operations,user-041,1,0,4.3
+USE-0523,2026-05-14,Capacity drill-down,Revenue Operations,user-042,1,0,4.2
+USE-0524,2026-05-14,Tooling intake,Cloud Operations,user-043,1,0,4.6
+USE-0525,2026-05-14,Executive operating review,Finance,user-044,1,0,4.1
+USE-0526,2026-05-14,Billing health,Go-to-Market,user-045,0,0,5
+USE-0527,2026-05-14,Capacity drill-down,Customer Success,user-046,0,0,3.4
+USE-0528,2026-05-14,Tooling intake,People Operations,user-047,0,0,3.9
+USE-0529,2026-05-15,Executive operating review,Revenue Operations,user-048,0,0,4.2
+USE-0530,2026-05-15,Billing health,Cloud Operations,user-049,0,1,3.3
+USE-0531,2026-05-15,Capacity drill-down,Finance,user-050,0,0,4.4
+USE-0532,2026-05-15,Tooling intake,Go-to-Market,user-051,1,0,4.1
+USE-0533,2026-05-15,Executive operating review,Customer Success,user-052,1,1,4.5
+USE-0534,2026-05-15,Billing health,People Operations,user-053,0,1,3.6
+USE-0535,2026-05-15,Capacity drill-down,Revenue Operations,user-054,0,0,3.3
+USE-0536,2026-05-15,Tooling intake,Cloud Operations,user-055,0,0,4.0
+USE-0537,2026-05-15,Executive operating review,Finance,user-056,0,0,3.9
+USE-0538,2026-05-15,Billing health,Go-to-Market,user-057,0,0,4.6
+USE-0539,2026-05-15,Capacity drill-down,Customer Success,user-058,0,0,3.1
+USE-0540,2026-05-15,Tooling intake,People Operations,user-059,1,0,4.5
+USE-0541,2026-05-16,Executive operating review,Revenue Operations,user-060,0,0,5
+USE-0542,2026-05-16,Billing health,Cloud Operations,user-061,0,0,5
+USE-0543,2026-05-16,Capacity drill-down,Finance,user-062,0,0,3.3
+USE-0544,2026-05-16,Tooling intake,Go-to-Market,user-063,0,0,4.0
+USE-0545,2026-05-16,Executive operating review,Customer Success,user-064,1,0,3.3
+USE-0546,2026-05-16,Billing health,People Operations,user-065,1,0,3.7
+USE-0547,2026-05-16,Capacity drill-down,Revenue Operations,user-066,1,0,3.9
+USE-0548,2026-05-16,Tooling intake,Cloud Operations,user-067,0,0,4.9
+USE-0549,2026-05-16,Executive operating review,Finance,user-068,0,0,4.2
+USE-0550,2026-05-16,Billing health,Go-to-Market,user-069,0,0,4.7
+USE-0551,2026-05-16,Capacity drill-down,Customer Success,user-070,0,0,4.5
+USE-0552,2026-05-16,Tooling intake,People Operations,user-071,0,0,3.6
+USE-0553,2026-05-17,Executive operating review,Revenue Operations,user-072,1,0,3.9
+USE-0554,2026-05-17,Billing health,Cloud Operations,user-073,0,0,2.1
+USE-0555,2026-05-17,Capacity drill-down,Finance,user-074,0,1,4.0
+USE-0556,2026-05-17,Tooling intake,Go-to-Market,user-075,1,0,4.4
+USE-0557,2026-05-17,Executive operating review,Customer Success,user-076,0,0,4.0
+USE-0558,2026-05-17,Billing health,People Operations,user-077,0,0,5
+USE-0559,2026-05-17,Capacity drill-down,Revenue Operations,user-078,1,0,4.5
+USE-0560,2026-05-17,Tooling intake,Cloud Operations,user-079,0,0,3.8
+USE-0561,2026-05-17,Executive operating review,Finance,user-080,1,0,4.8
+USE-0562,2026-05-17,Billing health,Go-to-Market,user-081,0,0,5
+USE-0563,2026-05-17,Capacity drill-down,Customer Success,user-082,1,0,4.8
+USE-0564,2026-05-17,Tooling intake,People Operations,user-083,1,0,3.5
+USE-0565,2026-05-18,Executive operating review,Revenue Operations,user-084,1,1,3.0
+USE-0566,2026-05-18,Billing health,Cloud Operations,user-085,0,0,4.6
+USE-0567,2026-05-18,Capacity drill-down,Finance,user-086,0,0,4.7
+USE-0568,2026-05-18,Tooling intake,Go-to-Market,user-087,0,0,4.2
+USE-0569,2026-05-18,Executive operating review,Customer Success,user-088,1,0,4.1
+USE-0570,2026-05-18,Billing health,People Operations,user-089,0,0,5
+USE-0571,2026-05-18,Capacity drill-down,Revenue Operations,user-090,0,0,4.3
+USE-0572,2026-05-18,Tooling intake,Cloud Operations,user-091,0,0,4.6
+USE-0573,2026-05-18,Executive operating review,Finance,user-092,1,0,4.0
+USE-0574,2026-05-18,Billing health,Go-to-Market,user-093,0,1,4.9
+USE-0575,2026-05-18,Capacity drill-down,Customer Success,user-094,1,0,3.9
+USE-0576,2026-05-18,Tooling intake,People Operations,user-095,1,0,3.6
+USE-0577,2026-05-19,Executive operating review,Revenue Operations,user-000,0,0,4.3
+USE-0578,2026-05-19,Billing health,Cloud Operations,user-001,1,0,3.5
+USE-0579,2026-05-19,Capacity drill-down,Finance,user-002,0,0,3.9
+USE-0580,2026-05-19,Tooling intake,Go-to-Market,user-003,1,0,3.6
+USE-0581,2026-05-19,Executive operating review,Customer Success,user-004,0,0,4.1
+USE-0582,2026-05-19,Billing health,People Operations,user-005,1,0,4.3
+USE-0583,2026-05-19,Capacity drill-down,Revenue Operations,user-006,1,0,3.4
+USE-0584,2026-05-19,Tooling intake,Cloud Operations,user-007,1,0,3.7
+USE-0585,2026-05-19,Executive operating review,Finance,user-008,0,0,4.4
+USE-0586,2026-05-19,Billing health,Go-to-Market,user-009,0,0,4.7
+USE-0587,2026-05-19,Capacity drill-down,Customer Success,user-010,0,0,4.5
+USE-0588,2026-05-19,Tooling intake,People Operations,user-011,0,0,4.0
+USE-0589,2026-05-20,Executive operating review,Revenue Operations,user-012,0,0,3.6
+USE-0590,2026-05-20,Billing health,Cloud Operations,user-013,1,0,3.5
+USE-0591,2026-05-20,Capacity drill-down,Finance,user-014,0,0,3.7
+USE-0592,2026-05-20,Tooling intake,Go-to-Market,user-015,0,0,4.3
+USE-0593,2026-05-20,Executive operating review,Customer Success,user-016,1,1,4.5
+USE-0594,2026-05-20,Billing health,People Operations,user-017,0,1,4.8
+USE-0595,2026-05-20,Capacity drill-down,Revenue Operations,user-018,1,0,4.0
+USE-0596,2026-05-20,Tooling intake,Cloud Operations,user-019,0,0,5
+USE-0597,2026-05-20,Executive operating review,Finance,user-020,1,1,3.7
+USE-0598,2026-05-20,Billing health,Go-to-Market,user-021,0,0,4.6
+USE-0599,2026-05-20,Capacity drill-down,Customer Success,user-022,0,0,4.9
+USE-0600,2026-05-20,Tooling intake,People Operations,user-023,0,0,4.0
+USE-0601,2026-05-21,Executive operating review,Revenue Operations,user-024,1,0,4.4
+USE-0602,2026-05-21,Billing health,Cloud Operations,user-025,0,0,5
+USE-0603,2026-05-21,Capacity drill-down,Finance,user-026,1,0,3.9
+USE-0604,2026-05-21,Tooling intake,Go-to-Market,user-027,1,0,4.1
+USE-0605,2026-05-21,Executive operating review,Customer Success,user-028,1,0,3.6
+USE-0606,2026-05-21,Billing health,People Operations,user-029,0,0,5.0
+USE-0607,2026-05-21,Capacity drill-down,Revenue Operations,user-030,0,1,4.9
+USE-0608,2026-05-21,Tooling intake,Cloud Operations,user-031,0,0,4.1
+USE-0609,2026-05-21,Executive operating review,Finance,user-032,1,0,3.4
+USE-0610,2026-05-21,Billing health,Go-to-Market,user-033,0,1,4.6
+USE-0611,2026-05-21,Capacity drill-down,Customer Success,user-034,1,0,3.8
+USE-0612,2026-05-21,Tooling intake,People Operations,user-035,1,0,4.4
+USE-0613,2026-05-22,Executive operating review,Revenue Operations,user-036,1,0,4.3
+USE-0614,2026-05-22,Billing health,Cloud Operations,user-037,1,0,4.8
+USE-0615,2026-05-22,Capacity drill-down,Finance,user-038,0,0,4.4
+USE-0616,2026-05-22,Tooling intake,Go-to-Market,user-039,0,0,4.7
+USE-0617,2026-05-22,Executive operating review,Customer Success,user-040,0,0,3.5
+USE-0618,2026-05-22,Billing health,People Operations,user-041,1,0,4.2
+USE-0619,2026-05-22,Capacity drill-down,Revenue Operations,user-042,0,1,4.0
+USE-0620,2026-05-22,Tooling intake,Cloud Operations,user-043,0,0,3.9
+USE-0621,2026-05-22,Executive operating review,Finance,user-044,1,0,3.8
+USE-0622,2026-05-22,Billing health,Go-to-Market,user-045,0,0,5
+USE-0623,2026-05-22,Capacity drill-down,Customer Success,user-046,0,0,3.8
+USE-0624,2026-05-22,Tooling intake,People Operations,user-047,0,0,4.8
+USE-0625,2026-05-23,Executive operating review,Revenue Operations,user-048,0,0,4.7
+USE-0626,2026-05-23,Billing health,Cloud Operations,user-049,1,0,4.8
+USE-0627,2026-05-23,Capacity drill-down,Finance,user-050,1,0,4.0
+USE-0628,2026-05-23,Tooling intake,Go-to-Market,user-051,1,0,4.2
+USE-0629,2026-05-23,Executive operating review,Customer Success,user-052,1,0,4.1
+USE-0630,2026-05-23,Billing health,People Operations,user-053,1,0,4.4
+USE-0631,2026-05-23,Capacity drill-down,Revenue Operations,user-054,1,0,4.9
+USE-0632,2026-05-23,Tooling intake,Cloud Operations,user-055,0,0,4.0
+USE-0633,2026-05-23,Executive operating review,Finance,user-056,0,0,3.8
+USE-0634,2026-05-23,Billing health,Go-to-Market,user-057,0,0,4.9
+USE-0635,2026-05-23,Capacity drill-down,Customer Success,user-058,0,0,4.0
+USE-0636,2026-05-23,Tooling intake,People Operations,user-059,0,0,5
+USE-0637,2026-05-24,Executive operating review,Revenue Operations,user-060,1,0,4.7
+USE-0638,2026-05-24,Billing health,Cloud Operations,user-061,0,0,4.4
+USE-0639,2026-05-24,Capacity drill-down,Finance,user-062,0,0,4.6
+USE-0640,2026-05-24,Tooling intake,Go-to-Market,user-063,1,0,4.3
+USE-0641,2026-05-24,Executive operating review,Customer Success,user-064,0,1,4.0
+USE-0642,2026-05-24,Billing health,People Operations,user-065,1,0,3.4
+USE-0643,2026-05-24,Capacity drill-down,Revenue Operations,user-066,1,0,4.3
+USE-0644,2026-05-24,Tooling intake,Cloud Operations,user-067,0,0,4.9
+USE-0645,2026-05-24,Executive operating review,Finance,user-068,1,0,5
+USE-0646,2026-05-24,Billing health,Go-to-Market,user-069,1,0,5
+USE-0647,2026-05-24,Capacity drill-down,Customer Success,user-070,0,1,3.0
+USE-0648,2026-05-24,Tooling intake,People Operations,user-071,0,0,4.3
+USE-0649,2026-05-25,Executive operating review,Revenue Operations,user-072,1,0,4.4
+USE-0650,2026-05-25,Billing health,Cloud Operations,user-073,1,0,5
+USE-0651,2026-05-25,Capacity drill-down,Finance,user-074,0,0,4.8
+USE-0652,2026-05-25,Tooling intake,Go-to-Market,user-075,0,0,5
+USE-0653,2026-05-25,Executive operating review,Customer Success,user-076,1,0,4.9
+USE-0654,2026-05-25,Billing health,People Operations,user-077,1,1,3.5
+USE-0655,2026-05-25,Capacity drill-down,Revenue Operations,user-078,1,0,3.8
+USE-0656,2026-05-25,Tooling intake,Cloud Operations,user-079,0,0,4.3
+USE-0657,2026-05-25,Executive operating review,Finance,user-080,0,0,4.4
+USE-0658,2026-05-25,Billing health,Go-to-Market,user-081,1,0,4.1
+USE-0659,2026-05-25,Capacity drill-down,Customer Success,user-082,1,0,4.1
+USE-0660,2026-05-25,Tooling intake,People Operations,user-083,1,1,4.8
+USE-0661,2026-05-26,Executive operating review,Revenue Operations,user-084,1,0,3.8
+USE-0662,2026-05-26,Billing health,Cloud Operations,user-085,0,0,4.5
+USE-0663,2026-05-26,Capacity drill-down,Finance,user-086,0,0,4.2
+USE-0664,2026-05-26,Tooling intake,Go-to-Market,user-087,1,0,5
+USE-0665,2026-05-26,Executive operating review,Customer Success,user-088,0,0,3.7
+USE-0666,2026-05-26,Billing health,People Operations,user-089,0,0,4.0
+USE-0667,2026-05-26,Capacity drill-down,Revenue Operations,user-090,0,0,3.4
+USE-0668,2026-05-26,Tooling intake,Cloud Operations,user-091,0,0,4.6
+USE-0669,2026-05-26,Executive operating review,Finance,user-092,1,0,4.1
+USE-0670,2026-05-26,Billing health,Go-to-Market,user-093,1,1,4.3
+USE-0671,2026-05-26,Capacity drill-down,Customer Success,user-094,1,0,3.9
+USE-0672,2026-05-26,Tooling intake,People Operations,user-095,1,1,4.5
+USE-0673,2026-05-27,Executive operating review,Revenue Operations,user-000,0,0,3.5
+USE-0674,2026-05-27,Billing health,Cloud Operations,user-001,0,0,4.1
+USE-0675,2026-05-27,Capacity drill-down,Finance,user-002,1,0,4.1
+USE-0676,2026-05-27,Tooling intake,Go-to-Market,user-003,0,0,4.9
+USE-0677,2026-05-27,Executive operating review,Customer Success,user-004,0,0,3.3
+USE-0678,2026-05-27,Billing health,People Operations,user-005,0,0,4.2
+USE-0679,2026-05-27,Capacity drill-down,Revenue Operations,user-006,1,0,4.2
+USE-0680,2026-05-27,Tooling intake,Cloud Operations,user-007,0,0,4.8
+USE-0681,2026-05-27,Executive operating review,Finance,user-008,1,1,3.1
+USE-0682,2026-05-27,Billing health,Go-to-Market,user-009,1,0,3.0
+USE-0683,2026-05-27,Capacity drill-down,Customer Success,user-010,1,0,3.8
+USE-0684,2026-05-27,Tooling intake,People Operations,user-011,1,0,3.1
+USE-0685,2026-05-28,Executive operating review,Revenue Operations,user-012,0,0,4.8
+USE-0686,2026-05-28,Billing health,Cloud Operations,user-013,0,0,4.0
+USE-0687,2026-05-28,Capacity drill-down,Finance,user-014,1,0,4.8
+USE-0688,2026-05-28,Tooling intake,Go-to-Market,user-015,0,0,3.9
+USE-0689,2026-05-28,Executive operating review,Customer Success,user-016,1,0,3.8
+USE-0690,2026-05-28,Billing health,People Operations,user-017,1,1,4.1
+USE-0691,2026-05-28,Capacity drill-down,Revenue Operations,user-018,1,0,4.2
+USE-0692,2026-05-28,Tooling intake,Cloud Operations,user-019,1,0,4.4
+USE-0693,2026-05-28,Executive operating review,Finance,user-020,1,0,3.8
+USE-0694,2026-05-28,Billing health,Go-to-Market,user-021,1,0,3.5
+USE-0695,2026-05-28,Capacity drill-down,Customer Success,user-022,1,0,3.8
+USE-0696,2026-05-28,Tooling intake,People Operations,user-023,1,0,3.7
+USE-0697,2026-05-29,Executive operating review,Revenue Operations,user-024,1,0,3.8
+USE-0698,2026-05-29,Billing health,Cloud Operations,user-025,1,0,4.8
+USE-0699,2026-05-29,Capacity drill-down,Finance,user-026,1,0,4.4
+USE-0700,2026-05-29,Tooling intake,Go-to-Market,user-027,0,0,3.7
+USE-0701,2026-05-29,Executive operating review,Customer Success,user-028,1,1,3.7
+USE-0702,2026-05-29,Billing health,People Operations,user-029,1,0,4.2
+USE-0703,2026-05-29,Capacity drill-down,Revenue Operations,user-030,1,0,4.5
+USE-0704,2026-05-29,Tooling intake,Cloud Operations,user-031,1,0,4.6
+USE-0705,2026-05-29,Executive operating review,Finance,user-032,0,1,4.7
+USE-0706,2026-05-29,Billing health,Go-to-Market,user-033,0,0,4.9
+USE-0707,2026-05-29,Capacity drill-down,Customer Success,user-034,0,0,4.5
+USE-0708,2026-05-29,Tooling intake,People Operations,user-035,0,0,3.5
+USE-0709,2026-05-30,Executive operating review,Revenue Operations,user-036,1,0,4.4
+USE-0710,2026-05-30,Billing health,Cloud Operations,user-037,0,0,2.5
+USE-0711,2026-05-30,Capacity drill-down,Finance,user-038,0,0,4.1
+USE-0712,2026-05-30,Tooling intake,Go-to-Market,user-039,1,0,4.0
+USE-0713,2026-05-30,Executive operating review,Customer Success,user-040,0,0,3.2
+USE-0714,2026-05-30,Billing health,People Operations,user-041,0,1,4.0
+USE-0715,2026-05-30,Capacity drill-down,Revenue Operations,user-042,1,0,5
+USE-0716,2026-05-30,Tooling intake,Cloud Operations,user-043,0,0,5
+USE-0717,2026-05-30,Executive operating review,Finance,user-044,0,0,4.6
+USE-0718,2026-05-30,Billing health,Go-to-Market,user-045,1,1,4.1
+USE-0719,2026-05-30,Capacity drill-down,Customer Success,user-046,0,0,5.0
+USE-0720,2026-05-30,Tooling intake,People Operations,user-047,0,0,4.6
